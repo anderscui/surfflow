@@ -1,5 +1,144 @@
 [
   {
+    "name": "flint-1.1",
+    "description": "Recursive's mixture-of-experts model for coding agents, with 39.8B total parameters, about 2.5B active per token, and a 256K context window.",
+    "capabilities": [
+      "tools",
+      "thinking"
+    ],
+    "sizes": [],
+    "downloads_text": "14.7K",
+    "downloads": 14700,
+    "tag_count": 7,
+    "update_date_raw": "Dec 2, 2026 3:25 PM UTC",
+    "update_date": "2026-12-02T15:25:00Z"
+  },
+  {
+    "name": "molmo3",
+    "description": "Ai2's fully open vision-language model, with stronger multi-image, 3D and spatial understanding.",
+    "capabilities": [
+      "vision"
+    ],
+    "sizes": [
+      "4b",
+      "8b"
+    ],
+    "downloads_text": "11.7K",
+    "downloads": 11700,
+    "tag_count": 7,
+    "update_date_raw": "Dec 3, 2026 8:55 PM UTC",
+    "update_date": "2026-12-03T20:55:00Z"
+  },
+  {
+    "name": "medgemma2",
+    "description": "Google's most advanced open model for health AI, built for real-world clinical workflows.",
+    "capabilities": [
+      "vision",
+      "tools",
+      "thinking",
+      "audio"
+    ],
+    "sizes": [
+      "e4b",
+      "26b"
+    ],
+    "downloads_text": "27K",
+    "downloads": 27000,
+    "tag_count": 18,
+    "update_date_raw": "Dec 3, 2026 7:01 AM UTC",
+    "update_date": "2026-12-03T07:01:00Z"
+  },
+  {
+    "name": "ergo",
+    "description": "Amazon's frontier open-weights model for software engineering and agentic workflows.",
+    "capabilities": [
+      "tools",
+      "thinking"
+    ],
+    "sizes": [],
+    "downloads_text": "5,179",
+    "downloads": 5179,
+    "tag_count": 1,
+    "update_date_raw": "Dec 1, 2026 5:00 PM UTC",
+    "update_date": "2026-12-01T17:00:00Z"
+  },
+  {
+    "name": "glm-5.4",
+    "description": "GLM-5.4 is Z.ai’s new flagship model built on a Loop Transformer architecture.",
+    "capabilities": [
+      "vision",
+      "tools",
+      "thinking"
+    ],
+    "sizes": [],
+    "downloads_text": "9,946",
+    "downloads": 9946,
+    "tag_count": 1,
+    "update_date_raw": "Dec 1, 2026 4:00 PM UTC",
+    "update_date": "2026-12-01T16:00:00Z"
+  },
+  {
+    "name": "inkling-2-mini",
+    "description": "Thinking Machines' small open-weights model: 26B parameters, 5.4B active, with looped layers for more computation per token.",
+    "capabilities": [
+      "vision",
+      "tools",
+      "thinking"
+    ],
+    "sizes": [],
+    "downloads_text": "372.2K",
+    "downloads": 372200,
+    "tag_count": 5,
+    "update_date_raw": "Dec 4, 2026 10:58 PM UTC",
+    "update_date": "2026-12-04T22:58:00Z"
+  },
+  {
+    "name": "hy4",
+    "description": "Tencent's flagship 770B open-weight model for coding, office work and research, with a 1M-token context and image and video understanding.",
+    "capabilities": [
+      "vision",
+      "tools",
+      "thinking"
+    ],
+    "sizes": [],
+    "downloads_text": "11K",
+    "downloads": 11000,
+    "tag_count": 1,
+    "update_date_raw": "Nov 19, 2026 11:00 PM UTC",
+    "update_date": "2026-11-19T23:00:00Z"
+  },
+  {
+    "name": "inkling-2-small",
+    "description": "594B Mixture-of-Experts model (17B active) with image input and up to 1M tokens of context, built for agentic coding and knowledge work.",
+    "capabilities": [
+      "vision",
+      "tools",
+      "thinking"
+    ],
+    "sizes": [],
+    "downloads_text": "17.5K",
+    "downloads": 17500,
+    "tag_count": 1,
+    "update_date_raw": "Nov 12, 2026 5:00 PM UTC",
+    "update_date": "2026-11-12T17:00:00Z"
+  },
+  {
+    "name": "ripple-preview",
+    "description": "65B dense model built for agentic coding, with up to 1M tokens of context.",
+    "capabilities": [
+      "tools",
+      "thinking"
+    ],
+    "sizes": [
+      "65b"
+    ],
+    "downloads_text": "218.2K",
+    "downloads": 218200,
+    "tag_count": 7,
+    "update_date_raw": "Nov 9, 2026 11:18 PM UTC",
+    "update_date": "2026-11-09T23:18:00Z"
+  },
+  {
     "name": "autotrust-jev",
     "description": "AutoTrust’s decision models return choices, yes/no probabilities, and ratings for the questions you supply",
     "capabilities": [
@@ -10,8 +149,8 @@
       "9b",
       "35b"
     ],
-    "downloads_text": "6,579",
-    "downloads": 6579,
+    "downloads_text": "108.6K",
+    "downloads": 108600,
     "tag_count": 11,
     "update_date_raw": "Nov 4, 2026 11:26 PM UTC",
     "update_date": "2026-11-04T23:26:00Z"
@@ -25,8 +164,8 @@
       "thinking"
     ],
     "sizes": [],
-    "downloads_text": "6,957",
-    "downloads": 6957,
+    "downloads_text": "44.1K",
+    "downloads": 44100,
     "tag_count": 1,
     "update_date_raw": "Nov 4, 2026 4:00 PM UTC",
     "update_date": "2026-11-04T16:00:00Z"
@@ -41,8 +180,8 @@
     "sizes": [
       "4b"
     ],
-    "downloads_text": "5,589",
-    "downloads": 5589,
+    "downloads_text": "76.4K",
+    "downloads": 76400,
     "tag_count": 5,
     "update_date_raw": "Nov 3, 2026 8:39 PM UTC",
     "update_date": "2026-11-03T20:39:00Z"
@@ -58,8 +197,8 @@
     "sizes": [
       "9b"
     ],
-    "downloads_text": "20.9K",
-    "downloads": 20900,
+    "downloads_text": "216.9K",
+    "downloads": 216900,
     "tag_count": 8,
     "update_date_raw": "Nov 3, 2026 4:14 PM UTC",
     "update_date": "2026-11-03T16:14:00Z"
@@ -74,8 +213,8 @@
     "sizes": [
       "1.7b"
     ],
-    "downloads_text": "51.2K",
-    "downloads": 51200,
+    "downloads_text": "154.7K",
+    "downloads": 154700,
     "tag_count": 9,
     "update_date_raw": "Oct 29, 2026 1:43 AM UTC",
     "update_date": "2026-10-29T01:43:00Z"
@@ -91,8 +230,8 @@
     "sizes": [
       "2b"
     ],
-    "downloads_text": "16.7K",
-    "downloads": 16700,
+    "downloads_text": "75.5K",
+    "downloads": 75500,
     "tag_count": 8,
     "update_date_raw": "Oct 29, 2026 1:55 AM UTC",
     "update_date": "2026-10-29T01:55:00Z"
@@ -108,8 +247,8 @@
     "sizes": [
       "2b"
     ],
-    "downloads_text": "35K",
-    "downloads": 35000,
+    "downloads_text": "108.9K",
+    "downloads": 108900,
     "tag_count": 8,
     "update_date_raw": "Oct 29, 2026 1:59 AM UTC",
     "update_date": "2026-10-29T01:59:00Z"
@@ -125,8 +264,8 @@
     "sizes": [
       "2b"
     ],
-    "downloads_text": "20K",
-    "downloads": 20000,
+    "downloads_text": "89.1K",
+    "downloads": 89100,
     "tag_count": 9,
     "update_date_raw": "Oct 29, 2026 1:50 AM UTC",
     "update_date": "2026-10-29T01:50:00Z"
@@ -144,8 +283,8 @@
       "9b",
       "27b"
     ],
-    "downloads_text": "52.3K",
-    "downloads": 52300,
+    "downloads_text": "181.3K",
+    "downloads": 181300,
     "tag_count": 16,
     "update_date_raw": "Oct 30, 2026 2:09 AM UTC",
     "update_date": "2026-10-30T02:09:00Z"
@@ -155,8 +294,8 @@
     "description": "Phonon is Gradium’s text-to-speech family. It turns written text into spoken audio as it generates, making it useful for reading assistant replies, narrating passages, and adding a voice to local apps.",
     "capabilities": [],
     "sizes": [],
-    "downloads_text": "50.7K",
-    "downloads": 50700,
+    "downloads_text": "195.3K",
+    "downloads": 195300,
     "tag_count": 14,
     "update_date_raw": "Oct 24, 2026 5:45 PM UTC",
     "update_date": "2026-10-24T17:45:00Z"
@@ -170,8 +309,8 @@
       "thinking"
     ],
     "sizes": [],
-    "downloads_text": "48.6K",
-    "downloads": 48600,
+    "downloads_text": "65.9K",
+    "downloads": 65900,
     "tag_count": 1,
     "update_date_raw": "Oct 19, 2026 4:00 PM UTC",
     "update_date": "2026-10-19T16:00:00Z"
@@ -186,8 +325,8 @@
     "sizes": [
       "40b"
     ],
-    "downloads_text": "57.8K",
-    "downloads": 57800,
+    "downloads_text": "140.2K",
+    "downloads": 140200,
     "tag_count": 7,
     "update_date_raw": "Oct 22, 2026 7:36 PM UTC",
     "update_date": "2026-10-22T19:36:00Z"
@@ -204,8 +343,8 @@
       "600m",
       "2b"
     ],
-    "downloads_text": "29.3K",
-    "downloads": 29300,
+    "downloads_text": "102.6K",
+    "downloads": 102600,
     "tag_count": 8,
     "update_date_raw": "Oct 27, 2026 4:56 PM UTC",
     "update_date": "2026-10-27T16:56:00Z"
@@ -224,8 +363,8 @@
       "9b",
       "27b"
     ],
-    "downloads_text": "121.1K",
-    "downloads": 121100,
+    "downloads_text": "270.3K",
+    "downloads": 270300,
     "tag_count": 9,
     "update_date_raw": "Oct 16, 2026 2:53 PM UTC",
     "update_date": "2026-10-16T14:53:00Z"
@@ -238,8 +377,8 @@
       "thinking"
     ],
     "sizes": [],
-    "downloads_text": "68.8K",
-    "downloads": 68800,
+    "downloads_text": "87.5K",
+    "downloads": 87500,
     "tag_count": 1,
     "update_date_raw": "Oct 16, 2026 1:00 PM UTC",
     "update_date": "2026-10-16T13:00:00Z"
@@ -253,8 +392,8 @@
       "thinking"
     ],
     "sizes": [],
-    "downloads_text": "18.9K",
-    "downloads": 18900,
+    "downloads_text": "32K",
+    "downloads": 32000,
     "tag_count": 1,
     "update_date_raw": "Oct 15, 2026 9:00 AM UTC",
     "update_date": "2026-10-15T09:00:00Z"
@@ -269,8 +408,8 @@
     "sizes": [
       "27b"
     ],
-    "downloads_text": "20.9K",
-    "downloads": 20900,
+    "downloads_text": "71.9K",
+    "downloads": 71900,
     "tag_count": 6,
     "update_date_raw": "Oct 17, 2026 10:30 PM UTC",
     "update_date": "2026-10-17T22:30:00Z"
@@ -286,8 +425,8 @@
       "2b",
       "3b"
     ],
-    "downloads_text": "41.6K",
-    "downloads": 41600,
+    "downloads_text": "122.6K",
+    "downloads": 122600,
     "tag_count": 7,
     "update_date_raw": "Oct 27, 2026 4:56 PM UTC",
     "update_date": "2026-10-27T16:56:00Z"
@@ -299,8 +438,8 @@
       "decision"
     ],
     "sizes": [],
-    "downloads_text": "22.6K",
-    "downloads": 22600,
+    "downloads_text": "63K",
+    "downloads": 63000,
     "tag_count": 16,
     "update_date_raw": "Oct 17, 2026 10:28 PM UTC",
     "update_date": "2026-10-17T22:28:00Z"
@@ -316,8 +455,8 @@
     "sizes": [
       "9b"
     ],
-    "downloads_text": "25K",
-    "downloads": 25000,
+    "downloads_text": "49.7K",
+    "downloads": 49700,
     "tag_count": 8,
     "update_date_raw": "Oct 13, 2026 12:39 AM UTC",
     "update_date": "2026-10-13T00:39:00Z"
@@ -334,8 +473,8 @@
     "sizes": [
       "e4b"
     ],
-    "downloads_text": "56.3K",
-    "downloads": 56300,
+    "downloads_text": "117.8K",
+    "downloads": 117800,
     "tag_count": 10,
     "update_date_raw": "Oct 23, 2026 9:18 PM UTC",
     "update_date": "2026-10-23T21:18:00Z"
@@ -349,8 +488,8 @@
       "thinking"
     ],
     "sizes": [],
-    "downloads_text": "26.1K",
-    "downloads": 26100,
+    "downloads_text": "45.9K",
+    "downloads": 45900,
     "tag_count": 1,
     "update_date_raw": "Oct 6, 2026 1:00 PM UTC",
     "update_date": "2026-10-06T13:00:00Z"
@@ -369,8 +508,8 @@
       "570m",
       "740m"
     ],
-    "downloads_text": "137.8K",
-    "downloads": 137800,
+    "downloads_text": "276K",
+    "downloads": 276000,
     "tag_count": 21,
     "update_date_raw": "Oct 15, 2026 5:40 AM UTC",
     "update_date": "2026-10-15T05:40:00Z"
@@ -384,8 +523,8 @@
     "sizes": [
       "2b"
     ],
-    "downloads_text": "28.5K",
-    "downloads": 28500,
+    "downloads_text": "145.8K",
+    "downloads": 145800,
     "tag_count": 5,
     "update_date_raw": "Oct 13, 2026 2:56 AM UTC",
     "update_date": "2026-10-13T02:56:00Z"
@@ -400,8 +539,8 @@
     "sizes": [
       "9b"
     ],
-    "downloads_text": "57.3K",
-    "downloads": 57300,
+    "downloads_text": "123K",
+    "downloads": 123000,
     "tag_count": 5,
     "update_date_raw": "Oct 14, 2026 2:23 AM UTC",
     "update_date": "2026-10-14T02:23:00Z"
@@ -416,8 +555,8 @@
     "sizes": [
       "27b"
     ],
-    "downloads_text": "70.5K",
-    "downloads": 70500,
+    "downloads_text": "161.2K",
+    "downloads": 161200,
     "tag_count": 9,
     "update_date_raw": "Oct 14, 2026 2:23 AM UTC",
     "update_date": "2026-10-14T02:23:00Z"
@@ -430,8 +569,8 @@
       "decision"
     ],
     "sizes": [],
-    "downloads_text": "22.6K",
-    "downloads": 22600,
+    "downloads_text": "53.6K",
+    "downloads": 53600,
     "tag_count": 7,
     "update_date_raw": "Oct 16, 2026 4:16 PM UTC",
     "update_date": "2026-10-16T16:16:00Z"
@@ -448,8 +587,8 @@
       "0.8b",
       "4b"
     ],
-    "downloads_text": "138.1K",
-    "downloads": 138100,
+    "downloads_text": "217.1K",
+    "downloads": 217100,
     "tag_count": 13,
     "update_date_raw": "Oct 14, 2026 2:24 AM UTC",
     "update_date": "2026-10-14T02:24:00Z"
@@ -465,8 +604,8 @@
     "sizes": [
       "9b"
     ],
-    "downloads_text": "73.6K",
-    "downloads": 73600,
+    "downloads_text": "133.2K",
+    "downloads": 133200,
     "tag_count": 8,
     "update_date_raw": "Oct 14, 2026 2:23 AM UTC",
     "update_date": "2026-10-14T02:23:00Z"
@@ -482,26 +621,11 @@
     "sizes": [
       "120b"
     ],
-    "downloads_text": "24.8K",
-    "downloads": 24800,
+    "downloads_text": "62.8K",
+    "downloads": 62800,
     "tag_count": 9,
     "update_date_raw": "Oct 15, 2026 5:36 PM UTC",
     "update_date": "2026-10-15T17:36:00Z"
-  },
-  {
-    "name": "mimo-v2.6-pro",
-    "description": "Xiaomi's flagship MiMo-V2.6 checkpoint, with 1.02T total parameters, 42B active, omnimodal input, and a 1M token context.",
-    "capabilities": [
-      "vision",
-      "tools",
-      "thinking"
-    ],
-    "sizes": [],
-    "downloads_text": "3,079",
-    "downloads": 3079,
-    "tag_count": 1,
-    "update_date_raw": "Sep 22, 2026 4:00 PM UTC",
-    "update_date": "2026-09-22T16:00:00Z"
   },
   {
     "name": "mimo-v2.6-flash",
@@ -512,8 +636,23 @@
       "thinking"
     ],
     "sizes": [],
-    "downloads_text": "3,182",
-    "downloads": 3182,
+    "downloads_text": "18.3K",
+    "downloads": 18300,
+    "tag_count": 1,
+    "update_date_raw": "Sep 22, 2026 4:00 PM UTC",
+    "update_date": "2026-09-22T16:00:00Z"
+  },
+  {
+    "name": "mimo-v2.6-pro",
+    "description": "Xiaomi's flagship MiMo-V2.6 checkpoint, with 1.02T total parameters, 42B active, omnimodal input, and a 1M token context.",
+    "capabilities": [
+      "vision",
+      "tools",
+      "thinking"
+    ],
+    "sizes": [],
+    "downloads_text": "17.1K",
+    "downloads": 17100,
     "tag_count": 1,
     "update_date_raw": "Sep 22, 2026 4:00 PM UTC",
     "update_date": "2026-09-22T16:00:00Z"
@@ -527,8 +666,8 @@
       "thinking"
     ],
     "sizes": [],
-    "downloads_text": "208.4K",
-    "downloads": 208400,
+    "downloads_text": "333K",
+    "downloads": 333000,
     "tag_count": 2,
     "update_date_raw": "Oct 17, 2026 10:00 AM UTC",
     "update_date": "2026-10-17T10:00:00Z"
@@ -542,11 +681,11 @@
       "thinking"
     ],
     "sizes": [],
-    "downloads_text": "235.8K",
-    "downloads": 235800,
+    "downloads_text": "334K",
+    "downloads": 334000,
     "tag_count": 6,
-    "update_date_raw": "Sep 5, 2026 5:55 PM UTC",
-    "update_date": "2026-09-05T17:55:00Z"
+    "update_date_raw": "Nov 9, 2026 11:57 PM UTC",
+    "update_date": "2026-11-09T23:57:00Z"
   },
   {
     "name": "glm-5.3-flash",
@@ -557,11 +696,26 @@
       "thinking"
     ],
     "sizes": [],
-    "downloads_text": "206.6K",
-    "downloads": 206600,
+    "downloads_text": "263.4K",
+    "downloads": 263400,
     "tag_count": 1,
     "update_date_raw": "Aug 26, 2026 2:00 PM UTC",
     "update_date": "2026-08-26T14:00:00Z"
+  },
+  {
+    "name": "qwen4",
+    "description": "Qwen 4 is Alibaba's newest open model, is fast and efficient, built for long, multi-step work like coding, agents and everyday knowledge tasks.",
+    "capabilities": [
+      "vision",
+      "tools",
+      "thinking"
+    ],
+    "sizes": [],
+    "downloads_text": "687.4K",
+    "downloads": 687400,
+    "tag_count": 7,
+    "update_date_raw": "Dec 3, 2026 11:46 PM UTC",
+    "update_date": "2026-12-03T23:46:00Z"
   },
   {
     "name": "ornith-1.5",
@@ -577,8 +731,8 @@
       "122b",
       "397b"
     ],
-    "downloads_text": "457.4K",
-    "downloads": 457400,
+    "downloads_text": "574K",
+    "downloads": 574000,
     "tag_count": 6,
     "update_date_raw": "Oct 20, 2026 1:50 PM UTC",
     "update_date": "2026-10-20T13:50:00Z"
@@ -591,8 +745,8 @@
       "thinking"
     ],
     "sizes": [],
-    "downloads_text": "182.6K",
-    "downloads": 182600,
+    "downloads_text": "463.8K",
+    "downloads": 463800,
     "tag_count": 1,
     "update_date_raw": "Aug 28, 2026 3:00 PM UTC",
     "update_date": "2026-08-28T15:00:00Z"
@@ -606,8 +760,8 @@
       "8b",
       "30b"
     ],
-    "downloads_text": "264.6K",
-    "downloads": 264600,
+    "downloads_text": "382.3K",
+    "downloads": 382300,
     "tag_count": 49,
     "update_date_raw": "Aug 27, 2026 9:41 PM UTC",
     "update_date": "2026-08-27T21:41:00Z"
@@ -623,11 +777,11 @@
     "sizes": [
       "27b"
     ],
-    "downloads_text": "5.9M",
-    "downloads": 5900000,
+    "downloads_text": "8.6M",
+    "downloads": 8600000,
     "tag_count": 13,
-    "update_date_raw": "Oct 30, 2026 4:01 PM UTC",
-    "update_date": "2026-10-30T16:01:00Z"
+    "update_date_raw": "Dec 2, 2026 8:33 PM UTC",
+    "update_date": "2026-12-02T20:33:00Z"
   },
   {
     "name": "nemotron-3.5-lightning",
@@ -639,8 +793,8 @@
     "sizes": [
       "30b"
     ],
-    "downloads_text": "866.1K",
-    "downloads": 866100,
+    "downloads_text": "978.3K",
+    "downloads": 978300,
     "tag_count": 11,
     "update_date_raw": "Oct 16, 2026 10:27 PM UTC",
     "update_date": "2026-10-16T22:27:00Z"
@@ -656,8 +810,8 @@
     "sizes": [
       "30b"
     ],
-    "downloads_text": "367.5K",
-    "downloads": 367500,
+    "downloads_text": "509.8K",
+    "downloads": 509800,
     "tag_count": 15,
     "update_date_raw": "Aug 28, 2026 7:09 PM UTC",
     "update_date": "2026-08-28T19:09:00Z"
@@ -671,8 +825,8 @@
       "thinking"
     ],
     "sizes": [],
-    "downloads_text": "117.4K",
-    "downloads": 117400,
+    "downloads_text": "134.5K",
+    "downloads": 134500,
     "tag_count": 1,
     "update_date_raw": "Jul 27, 2026 3:53 PM UTC",
     "update_date": "2026-07-27T15:53:00Z"
@@ -685,8 +839,8 @@
       "thinking"
     ],
     "sizes": [],
-    "downloads_text": "189.8K",
-    "downloads": 189800,
+    "downloads_text": "219.3K",
+    "downloads": 219300,
     "tag_count": 8,
     "update_date_raw": "Aug 28, 2026 6:53 PM UTC",
     "update_date": "2026-08-28T18:53:00Z"
@@ -699,8 +853,8 @@
       "thinking"
     ],
     "sizes": [],
-    "downloads_text": "150.8K",
-    "downloads": 150800,
+    "downloads_text": "176.6K",
+    "downloads": 176600,
     "tag_count": 7,
     "update_date_raw": "Aug 31, 2026 8:58 PM UTC",
     "update_date": "2026-08-31T20:58:00Z"
@@ -716,8 +870,8 @@
       "9b",
       "35b"
     ],
-    "downloads_text": "740.9K",
-    "downloads": 740900,
+    "downloads_text": "848K",
+    "downloads": 848000,
     "tag_count": 9,
     "update_date_raw": "Jun 27, 2026 8:45 PM UTC",
     "update_date": "2026-06-27T20:45:00Z"
@@ -730,8 +884,8 @@
       "thinking"
     ],
     "sizes": [],
-    "downloads_text": "86.8K",
-    "downloads": 86800,
+    "downloads_text": "108.8K",
+    "downloads": 108800,
     "tag_count": 7,
     "update_date_raw": "Jun 18, 2026 1:39 AM UTC",
     "update_date": "2026-06-18T01:39:00Z"
@@ -744,8 +898,8 @@
       "thinking"
     ],
     "sizes": [],
-    "downloads_text": "382.2K",
-    "downloads": 382200,
+    "downloads_text": "397.1K",
+    "downloads": 397100,
     "tag_count": 1,
     "update_date_raw": "Jun 16, 2026 5:39 PM UTC",
     "update_date": "2026-06-16T17:39:00Z"
@@ -759,8 +913,8 @@
       "thinking"
     ],
     "sizes": [],
-    "downloads_text": "259.9K",
-    "downloads": 259899,
+    "downloads_text": "277.2K",
+    "downloads": 277200,
     "tag_count": 1,
     "update_date_raw": "Jun 13, 2026 12:26 AM UTC",
     "update_date": "2026-06-13T00:26:00Z"
@@ -773,8 +927,8 @@
       "thinking"
     ],
     "sizes": [],
-    "downloads_text": "148.9K",
-    "downloads": 148900,
+    "downloads_text": "167.2K",
+    "downloads": 167200,
     "tag_count": 1,
     "update_date_raw": "Jun 4, 2026 12:00 AM UTC",
     "update_date": "2026-06-04T00:00:00Z"
@@ -790,8 +944,8 @@
       "8b",
       "24b"
     ],
-    "downloads_text": "305.9K",
-    "downloads": 305900,
+    "downloads_text": "438.1K",
+    "downloads": 438100,
     "tag_count": 10,
     "update_date_raw": "Oct 15, 2026 6:20 AM UTC",
     "update_date": "2026-10-15T06:20:00Z"
@@ -805,8 +959,8 @@
       "thinking"
     ],
     "sizes": [],
-    "downloads_text": "538.3K",
-    "downloads": 538300,
+    "downloads_text": "556.8K",
+    "downloads": 556800,
     "tag_count": 1,
     "update_date_raw": "Jun 1, 2026 1:34 AM UTC",
     "update_date": "2026-06-01T01:34:00Z"
@@ -820,8 +974,8 @@
     "sizes": [
       "8b"
     ],
-    "downloads_text": "71.5K",
-    "downloads": 71500,
+    "downloads_text": "95K",
+    "downloads": 95000,
     "tag_count": 13,
     "update_date_raw": "Jun 2, 2026 8:02 AM UTC",
     "update_date": "2026-06-02T08:02:00Z"
@@ -835,8 +989,8 @@
     "sizes": [
       "1b"
     ],
-    "downloads_text": "88.9K",
-    "downloads": 88900,
+    "downloads_text": "125.5K",
+    "downloads": 125500,
     "tag_count": 13,
     "update_date_raw": "Jun 2, 2026 7:54 AM UTC",
     "update_date": "2026-06-02T07:54:00Z"
@@ -851,8 +1005,8 @@
     "sizes": [
       "8b"
     ],
-    "downloads_text": "47.3K",
-    "downloads": 47300,
+    "downloads_text": "65.1K",
+    "downloads": 65099,
     "tag_count": 16,
     "update_date_raw": "Jun 10, 2026 9:07 PM UTC",
     "update_date": "2026-06-10T21:07:00Z"
@@ -868,8 +1022,8 @@
     "sizes": [
       "128b"
     ],
-    "downloads_text": "439.6K",
-    "downloads": 439600,
+    "downloads_text": "455.1K",
+    "downloads": 455100,
     "tag_count": 5,
     "update_date_raw": "May 5, 2026 11:14 PM UTC",
     "update_date": "2026-05-05T23:14:00Z"
@@ -885,8 +1039,8 @@
       "8b",
       "30b"
     ],
-    "downloads_text": "613.5K",
-    "downloads": 613500,
+    "downloads_text": "736.8K",
+    "downloads": 736800,
     "tag_count": 48,
     "update_date_raw": "May 19, 2026 9:58 PM UTC",
     "update_date": "2026-05-19T21:58:00Z"
@@ -903,8 +1057,8 @@
     "sizes": [
       "33b"
     ],
-    "downloads_text": "735.9K",
-    "downloads": 735900,
+    "downloads_text": "793.1K",
+    "downloads": 793100,
     "tag_count": 9,
     "update_date_raw": "Oct 18, 2026 9:14 PM UTC",
     "update_date": "2026-10-18T21:14:00Z"
@@ -917,8 +1071,8 @@
       "thinking"
     ],
     "sizes": [],
-    "downloads_text": "492.5K",
-    "downloads": 492500,
+    "downloads_text": "549.8K",
+    "downloads": 549800,
     "tag_count": 2,
     "update_date_raw": "Aug 13, 2026 3:00 PM UTC",
     "update_date": "2026-08-13T15:00:00Z"
@@ -931,8 +1085,8 @@
       "thinking"
     ],
     "sizes": [],
-    "downloads_text": "43.4K",
-    "downloads": 43400,
+    "downloads_text": "61.9K",
+    "downloads": 61900,
     "tag_count": 7,
     "update_date_raw": "Jul 25, 2026 6:19 PM UTC",
     "update_date": "2026-07-25T18:19:00Z"
@@ -949,8 +1103,8 @@
       "27b",
       "35b"
     ],
-    "downloads_text": "7.5M",
-    "downloads": 7500000,
+    "downloads_text": "8.1M",
+    "downloads": 8100000,
     "tag_count": 35,
     "update_date_raw": "Oct 30, 2026 1:31 AM UTC",
     "update_date": "2026-10-30T01:31:00Z"
@@ -964,8 +1118,8 @@
     "sizes": [
       "4b"
     ],
-    "downloads_text": "222.3K",
-    "downloads": 222300,
+    "downloads_text": "256.4K",
+    "downloads": 256399,
     "tag_count": 5,
     "update_date_raw": "Apr 16, 2026 12:04 AM UTC",
     "update_date": "2026-04-16T00:04:00Z"
@@ -980,8 +1134,8 @@
       "4b",
       "27b"
     ],
-    "downloads_text": "475.3K",
-    "downloads": 475300,
+    "downloads_text": "519.5K",
+    "downloads": 519500,
     "tag_count": 9,
     "update_date_raw": "Apr 16, 2026 12:08 AM UTC",
     "update_date": "2026-04-16T00:08:00Z"
@@ -995,8 +1149,8 @@
       "thinking"
     ],
     "sizes": [],
-    "downloads_text": "506K",
-    "downloads": 506000,
+    "downloads_text": "536.9K",
+    "downloads": 536900,
     "tag_count": 1,
     "update_date_raw": "Apr 20, 2026 8:09 PM UTC",
     "update_date": "2026-04-20T20:09:00Z"
@@ -1011,25 +1165,11 @@
     "sizes": [
       "30b"
     ],
-    "downloads_text": "164.8K",
-    "downloads": 164800,
+    "downloads_text": "200.2K",
+    "downloads": 200200,
     "tag_count": 9,
     "update_date_raw": "Oct 19, 2026 2:20 AM UTC",
     "update_date": "2026-10-19T02:20:00Z"
-  },
-  {
-    "name": "minimax-m2.7",
-    "description": "MiniMax's M2-series model for coding, agentic workflows, and professional productivity.",
-    "capabilities": [
-      "tools",
-      "thinking"
-    ],
-    "sizes": [],
-    "downloads_text": "2.4M",
-    "downloads": 2400000,
-    "tag_count": 1,
-    "update_date_raw": "Mar 18, 2026 6:05 PM UTC",
-    "update_date": "2026-03-18T18:05:00Z"
   },
   {
     "name": "gemma4",
@@ -1047,8 +1187,8 @@
       "26b",
       "31b"
     ],
-    "downloads_text": "28.7M",
-    "downloads": 28700000,
+    "downloads_text": "30.8M",
+    "downloads": 30800000,
     "tag_count": 51,
     "update_date_raw": "Oct 12, 2026 10:18 PM UTC",
     "update_date": "2026-10-12T22:18:00Z"
@@ -1062,8 +1202,8 @@
     "sizes": [
       "24b"
     ],
-    "downloads_text": "1.1M",
-    "downloads": 1100000,
+    "downloads_text": "1.2M",
+    "downloads": 1200000,
     "tag_count": 6,
     "update_date_raw": "Feb 24, 2026 1:17 AM UTC",
     "update_date": "2026-02-24T01:17:00Z"
@@ -1101,8 +1241,8 @@
       "35b",
       "122b"
     ],
-    "downloads_text": "24.6M",
-    "downloads": 24600000,
+    "downloads_text": "28.8M",
+    "downloads": 28800000,
     "tag_count": 72,
     "update_date_raw": "Oct 13, 2026 5:35 PM UTC",
     "update_date": "2026-10-13T17:35:00Z"
@@ -1115,8 +1255,8 @@
       "tools"
     ],
     "sizes": [],
-    "downloads_text": "9M",
-    "downloads": 9000000,
+    "downloads_text": "9.6M",
+    "downloads": 9600000,
     "tag_count": 3,
     "update_date_raw": "Oct 14, 2026 3:27 PM UTC",
     "update_date": "2026-10-14T15:27:00Z"
@@ -1145,8 +1285,8 @@
       "thinking"
     ],
     "sizes": [],
-    "downloads_text": "2.1M",
-    "downloads": 2100000,
+    "downloads_text": "2.3M",
+    "downloads": 2300000,
     "tag_count": 4,
     "update_date_raw": "Jun 5, 2026 4:16 PM UTC",
     "update_date": "2026-06-05T16:16:00Z"
@@ -1162,8 +1302,8 @@
       "12b",
       "27b"
     ],
-    "downloads_text": "2.9M",
-    "downloads": 2900000,
+    "downloads_text": "3M",
+    "downloads": 3000000,
     "tag_count": 13,
     "update_date_raw": "Jan 16, 2026 8:57 PM UTC",
     "update_date": "2026-01-16T20:57:00Z"
@@ -1177,8 +1317,8 @@
     "sizes": [
       "270m"
     ],
-    "downloads_text": "211.4K",
-    "downloads": 211400,
+    "downloads_text": "245K",
+    "downloads": 245000,
     "tag_count": 4,
     "update_date_raw": "Dec 18, 2025 7:03 AM UTC",
     "update_date": "2025-12-18T07:03:00Z"
@@ -1193,8 +1333,8 @@
     "sizes": [
       "32b"
     ],
-    "downloads_text": "317.8K",
-    "downloads": 317800,
+    "downloads_text": "335.1K",
+    "downloads": 335100,
     "tag_count": 10,
     "update_date_raw": "Dec 16, 2025 5:56 AM UTC",
     "update_date": "2025-12-16T05:56:00Z"
@@ -1210,9 +1350,9 @@
       "4b",
       "30b"
     ],
-    "downloads_text": "987.9K",
-    "downloads": 987900,
-    "tag_count": 20,
+    "downloads_text": "1.1M",
+    "downloads": 1100000,
+    "tag_count": 19,
     "update_date_raw": "Oct 17, 2026 8:28 PM UTC",
     "update_date": "2026-10-17T20:28:00Z"
   },
@@ -1227,8 +1367,8 @@
       "7b",
       "32b"
     ],
-    "downloads_text": "483.3K",
-    "downloads": 483300,
+    "downloads_text": "508.2K",
+    "downloads": 508200,
     "tag_count": 15,
     "update_date_raw": "Dec 16, 2025 5:55 AM UTC",
     "update_date": "2025-12-16T05:55:00Z"
@@ -1240,8 +1380,8 @@
       "embedding"
     ],
     "sizes": [],
-    "downloads_text": "1.3M",
-    "downloads": 1300000,
+    "downloads_text": "1.5M",
+    "downloads": 1500000,
     "tag_count": 1,
     "update_date_raw": "Dec 10, 2025 10:09 PM UTC",
     "update_date": "2025-12-10T22:09:00Z"
@@ -1256,8 +1396,8 @@
     "sizes": [
       "24b"
     ],
-    "downloads_text": "2.6M",
-    "downloads": 2600000,
+    "downloads_text": "2.9M",
+    "downloads": 2900000,
     "tag_count": 6,
     "update_date_raw": "Dec 13, 2025 6:47 AM UTC",
     "update_date": "2025-12-13T06:47:00Z"
@@ -1271,8 +1411,8 @@
     "sizes": [
       "8b"
     ],
-    "downloads_text": "524.8K",
-    "downloads": 524800,
+    "downloads_text": "553K",
+    "downloads": 553000,
     "tag_count": 5,
     "update_date_raw": "Dec 9, 2025 7:48 AM UTC",
     "update_date": "2025-12-09T07:48:00Z"
@@ -1286,8 +1426,8 @@
     "sizes": [
       "123b"
     ],
-    "downloads_text": "376.8K",
-    "downloads": 376800,
+    "downloads_text": "399.6K",
+    "downloads": 399600,
     "tag_count": 5,
     "update_date_raw": "Dec 12, 2025 1:21 AM UTC",
     "update_date": "2025-12-12T01:21:00Z"
@@ -1304,25 +1444,11 @@
       "8b",
       "14b"
     ],
-    "downloads_text": "1.6M",
-    "downloads": 1600000,
+    "downloads_text": "1.7M",
+    "downloads": 1700000,
     "tag_count": 13,
     "update_date_raw": "Dec 13, 2025 1:59 AM UTC",
     "update_date": "2025-12-13T01:59:00Z"
-  },
-  {
-    "name": "mistral-large-3",
-    "description": "A general-purpose multimodal mixture-of-experts model for production-grade tasks and enterprise workloads.",
-    "capabilities": [
-      "vision",
-      "tools"
-    ],
-    "sizes": [],
-    "downloads_text": "155.7K",
-    "downloads": 155700,
-    "tag_count": 1,
-    "update_date_raw": "Dec 2, 2025 11:19 PM UTC",
-    "update_date": "2025-12-02T23:19:00Z"
   },
   {
     "name": "deepseek-ocr",
@@ -1333,8 +1459,8 @@
     "sizes": [
       "3b"
     ],
-    "downloads_text": "682.5K",
-    "downloads": 682500,
+    "downloads_text": "739.1K",
+    "downloads": 739100,
     "tag_count": 3,
     "update_date_raw": "Nov 19, 2025 8:26 PM UTC",
     "update_date": "2025-11-19T20:26:00Z"
@@ -1346,8 +1472,8 @@
     "sizes": [
       "671b"
     ],
-    "downloads_text": "237.8K",
-    "downloads": 237800,
+    "downloads_text": "258.1K",
+    "downloads": 258100,
     "tag_count": 5,
     "update_date_raw": "Nov 19, 2025 6:22 PM UTC",
     "update_date": "2025-11-19T18:22:00Z"
@@ -1363,8 +1489,8 @@
       "20b",
       "120b"
     ],
-    "downloads_text": "176.8K",
-    "downloads": 176800,
+    "downloads_text": "191.5K",
+    "downloads": 191500,
     "tag_count": 3,
     "update_date_raw": "Oct 29, 2025 2:04 AM UTC",
     "update_date": "2025-10-29T02:04:00Z"
@@ -1380,8 +1506,8 @@
       "1b",
       "3b"
     ],
-    "downloads_text": "1.6M",
-    "downloads": 1600000,
+    "downloads_text": "1.7M",
+    "downloads": 1700000,
     "tag_count": 17,
     "update_date_raw": "Oct 29, 2025 1:53 PM UTC",
     "update_date": "2025-10-29T13:53:00Z"
@@ -1397,8 +1523,8 @@
       "4b",
       "8b"
     ],
-    "downloads_text": "4.5M",
-    "downloads": 4500000,
+    "downloads_text": "5.1M",
+    "downloads": 5100000,
     "tag_count": 12,
     "update_date_raw": "Sep 23, 2025 8:26 PM UTC",
     "update_date": "2025-09-23T20:26:00Z"
@@ -1419,8 +1545,8 @@
       "32b",
       "235b"
     ],
-    "downloads_text": "7.1M",
-    "downloads": 7100000,
+    "downloads_text": "7.8M",
+    "downloads": 7800000,
     "tag_count": 57,
     "update_date_raw": "Oct 20, 2026 3:50 AM UTC",
     "update_date": "2026-10-20T03:50:00Z"
@@ -1435,8 +1561,8 @@
     "sizes": [
       "80b"
     ],
-    "downloads_text": "612.7K",
-    "downloads": 612700,
+    "downloads_text": "634.2K",
+    "downloads": 634200,
     "tag_count": 9,
     "update_date_raw": "Dec 5, 2025 4:37 AM UTC",
     "update_date": "2025-12-05T04:37:00Z"
@@ -1450,8 +1576,8 @@
     "sizes": [
       "300m"
     ],
-    "downloads_text": "2.7M",
-    "downloads": 2700000,
+    "downloads_text": "3.1M",
+    "downloads": 3100000,
     "tag_count": 5,
     "update_date_raw": "Sep 9, 2025 12:17 AM UTC",
     "update_date": "2025-09-09T00:17:00Z"
@@ -1466,8 +1592,8 @@
     "sizes": [
       "671b"
     ],
-    "downloads_text": "749.9K",
-    "downloads": 749900,
+    "downloads_text": "774.2K",
+    "downloads": 774200,
     "tag_count": 7,
     "update_date_raw": "Sep 27, 2025 12:46 AM UTC",
     "update_date": "2025-09-27T00:46:00Z"
@@ -1483,8 +1609,8 @@
       "20b",
       "120b"
     ],
-    "downloads_text": "14.7M",
-    "downloads": 14700000,
+    "downloads_text": "16.4M",
+    "downloads": 16399999,
     "tag_count": 5,
     "update_date_raw": "Oct 9, 2026 3:23 PM UTC",
     "update_date": "2026-10-09T15:23:00Z"
@@ -1499,8 +1625,8 @@
       "30b",
       "480b"
     ],
-    "downloads_text": "10.7M",
-    "downloads": 10700000,
+    "downloads_text": "11.7M",
+    "downloads": 11700000,
     "tag_count": 9,
     "update_date_raw": "Sep 23, 2025 7:14 PM UTC",
     "update_date": "2025-09-23T19:14:00Z"
@@ -1515,8 +1641,8 @@
     "sizes": [
       "24b"
     ],
-    "downloads_text": "2.5M",
-    "downloads": 2500000,
+    "downloads_text": "2.6M",
+    "downloads": 2600000,
     "tag_count": 5,
     "update_date_raw": "Jun 20, 2025 10:59 PM UTC",
     "update_date": "2025-06-20T22:59:00Z"
@@ -1531,8 +1657,8 @@
       "e2b",
       "e4b"
     ],
-    "downloads_text": "2.4M",
-    "downloads": 2400000,
+    "downloads_text": "2.6M",
+    "downloads": 2600000,
     "tag_count": 11,
     "update_date_raw": "Oct 14, 2026 5:10 PM UTC",
     "update_date": "2026-10-14T17:10:00Z"
@@ -1562,8 +1688,8 @@
     "sizes": [
       "24b"
     ],
-    "downloads_text": "1.1M",
-    "downloads": 1100000,
+    "downloads_text": "1.2M",
+    "downloads": 1200000,
     "tag_count": 5,
     "update_date_raw": "Jul 4, 2025 6:29 PM UTC",
     "update_date": "2025-07-04T18:29:00Z"
@@ -1580,8 +1706,8 @@
       "32b",
       "72b"
     ],
-    "downloads_text": "5.8M",
-    "downloads": 5800000,
+    "downloads_text": "6.9M",
+    "downloads": 6900000,
     "tag_count": 17,
     "update_date_raw": "May 22, 2025 9:01 PM UTC",
     "update_date": "2025-05-22T21:01:00Z"
@@ -1593,8 +1719,8 @@
     "sizes": [
       "14b"
     ],
-    "downloads_text": "1.7M",
-    "downloads": 1700000,
+    "downloads_text": "1.8M",
+    "downloads": 1800000,
     "tag_count": 9,
     "update_date_raw": "May 1, 2025 5:32 AM UTC",
     "update_date": "2025-05-01T05:32:00Z"
@@ -1606,8 +1732,8 @@
     "sizes": [
       "3.8b"
     ],
-    "downloads_text": "328.6K",
-    "downloads": 328600,
+    "downloads_text": "346.4K",
+    "downloads": 346400,
     "tag_count": 5,
     "update_date_raw": "May 1, 2025 3:53 AM UTC",
     "update_date": "2025-05-01T03:53:00Z"
@@ -1629,8 +1755,8 @@
       "32b",
       "235b"
     ],
-    "downloads_text": "42.7M",
-    "downloads": 42700000,
+    "downloads_text": "46.1M",
+    "downloads": 46100000,
     "tag_count": 58,
     "update_date_raw": "Oct 10, 2025 8:18 PM UTC",
     "update_date": "2025-10-10T20:18:00Z"
@@ -1645,8 +1771,8 @@
       "2b",
       "8b"
     ],
-    "downloads_text": "1.1M",
-    "downloads": 1100000,
+    "downloads_text": "1.2M",
+    "downloads": 1200000,
     "tag_count": 3,
     "update_date_raw": "Apr 16, 2025 2:49 PM UTC",
     "update_date": "2025-04-16T14:49:00Z"
@@ -1659,8 +1785,8 @@
       "1.5b",
       "14b"
     ],
-    "downloads_text": "981.6K",
-    "downloads": 981600,
+    "downloads_text": "1M",
+    "downloads": 1000000,
     "tag_count": 9,
     "update_date_raw": "Apr 8, 2025 10:53 PM UTC",
     "update_date": "2025-04-08T22:53:00Z"
@@ -1675,8 +1801,8 @@
     "sizes": [
       "24b"
     ],
-    "downloads_text": "835.4K",
-    "downloads": 835400,
+    "downloads_text": "1.1M",
+    "downloads": 1100000,
     "tag_count": 5,
     "update_date_raw": "Apr 7, 2025 4:59 PM UTC",
     "update_date": "2025-04-07T16:59:00Z"
@@ -1694,8 +1820,8 @@
       "32b",
       "70b"
     ],
-    "downloads_text": "2.1M",
-    "downloads": 2100000,
+    "downloads_text": "2.2M",
+    "downloads": 2200000,
     "tag_count": 20,
     "update_date_raw": "Apr 8, 2025 5:38 PM UTC",
     "update_date": "2025-04-08T17:38:00Z"
@@ -1711,8 +1837,8 @@
       "16x17b",
       "128x17b"
     ],
-    "downloads_text": "1.9M",
-    "downloads": 1900000,
+    "downloads_text": "2M",
+    "downloads": 2000000,
     "tag_count": 11,
     "update_date_raw": "Jun 16, 2025 8:45 PM UTC",
     "update_date": "2025-06-16T20:45:00Z"
@@ -1726,8 +1852,8 @@
       "7.8b",
       "32b"
     ],
-    "downloads_text": "792.6K",
-    "downloads": 792600,
+    "downloads_text": "815.2K",
+    "downloads": 815200,
     "tag_count": 13,
     "update_date_raw": "Mar 19, 2025 5:04 PM UTC",
     "update_date": "2025-03-19T17:04:00Z"
@@ -1741,8 +1867,8 @@
     "sizes": [
       "111b"
     ],
-    "downloads_text": "245.3K",
-    "downloads": 245300,
+    "downloads_text": "263.4K",
+    "downloads": 263400,
     "tag_count": 5,
     "update_date_raw": "Mar 13, 2025 12:39 PM UTC",
     "update_date": "2025-03-13T12:39:00Z"
@@ -1760,8 +1886,8 @@
       "12b",
       "27b"
     ],
-    "downloads_text": "41.7M",
-    "downloads": 41700000,
+    "downloads_text": "42.5M",
+    "downloads": 42500000,
     "tag_count": 29,
     "update_date_raw": "Oct 9, 2026 3:09 PM UTC",
     "update_date": "2026-10-09T15:09:00Z"
@@ -1775,8 +1901,8 @@
     "sizes": [
       "7b"
     ],
-    "downloads_text": "215.4K",
-    "downloads": 215400,
+    "downloads_text": "224.4K",
+    "downloads": 224400,
     "tag_count": 5,
     "update_date_raw": "Feb 28, 2025 9:28 PM UTC",
     "update_date": "2025-02-28T21:28:00Z"
@@ -1791,8 +1917,8 @@
     "sizes": [
       "2b"
     ],
-    "downloads_text": "1M",
-    "downloads": 1000000,
+    "downloads_text": "1.1M",
+    "downloads": 1100000,
     "tag_count": 5,
     "update_date_raw": "Feb 27, 2025 7:26 PM UTC",
     "update_date": "2025-02-27T19:26:00Z"
@@ -1806,8 +1932,8 @@
     "sizes": [
       "3.8b"
     ],
-    "downloads_text": "1.6M",
-    "downloads": 1600000,
+    "downloads_text": "2M",
+    "downloads": 2000000,
     "tag_count": 5,
     "update_date_raw": "Feb 28, 2025 8:02 PM UTC",
     "update_date": "2025-02-28T20:02:00Z"
@@ -1822,8 +1948,8 @@
       "2b",
       "8b"
     ],
-    "downloads_text": "477.5K",
-    "downloads": 477500,
+    "downloads_text": "501K",
+    "downloads": 501000,
     "tag_count": 9,
     "update_date_raw": "Feb 26, 2025 5:48 AM UTC",
     "update_date": "2025-02-26T05:48:00Z"
@@ -1836,8 +1962,8 @@
       "70b",
       "671b"
     ],
-    "downloads_text": "437.5K",
-    "downloads": 437500,
+    "downloads_text": "448.7K",
+    "downloads": 448700,
     "tag_count": 9,
     "update_date_raw": "Feb 21, 2025 3:28 PM UTC",
     "update_date": "2025-02-21T15:28:00Z"
@@ -1862,8 +1988,8 @@
       "tools"
     ],
     "sizes": [],
-    "downloads_text": "2.1M",
-    "downloads": 2100000,
+    "downloads_text": "2.3M",
+    "downloads": 2300000,
     "tag_count": 3,
     "update_date_raw": "Feb 4, 2026 7:46 AM UTC",
     "update_date": "2026-02-04T07:46:00Z"
@@ -1898,8 +2024,8 @@
       "70b",
       "671b"
     ],
-    "downloads_text": "94.8M",
-    "downloads": 94800000,
+    "downloads_text": "95.8M",
+    "downloads": 95800000,
     "tag_count": 35,
     "update_date_raw": "Jul 2, 2025 6:09 AM UTC",
     "update_date": "2025-07-02T06:09:00Z"
@@ -1927,8 +2053,8 @@
     "sizes": [
       "7b"
     ],
-    "downloads_text": "351.5K",
-    "downloads": 351500,
+    "downloads_text": "372K",
+    "downloads": 372000,
     "tag_count": 5,
     "update_date_raw": "Jan 16, 2025 10:27 PM UTC",
     "update_date": "2025-01-16T22:27:00Z"
@@ -1953,8 +2079,8 @@
     "sizes": [
       "14b"
     ],
-    "downloads_text": "7.8M",
-    "downloads": 7800000,
+    "downloads_text": "7.9M",
+    "downloads": 7900000,
     "tag_count": 5,
     "update_date_raw": "Jan 8, 2025 6:08 PM UTC",
     "update_date": "2025-01-08T18:08:00Z"
@@ -1966,8 +2092,8 @@
     "sizes": [
       "8b"
     ],
-    "downloads_text": "4.2M",
-    "downloads": 4200000,
+    "downloads_text": "4.3M",
+    "downloads": 4300000,
     "tag_count": 5,
     "update_date_raw": "Jan 5, 2025 7:38 PM UTC",
     "update_date": "2025-01-05T19:38:00Z"
@@ -1979,8 +2105,8 @@
     "sizes": [
       "3b"
     ],
-    "downloads_text": "273.4K",
-    "downloads": 273400,
+    "downloads_text": "291.2K",
+    "downloads": 291200,
     "tag_count": 5,
     "update_date_raw": "Dec 30, 2024 9:33 PM UTC",
     "update_date": "2024-12-30T21:33:00Z"
@@ -2043,8 +2169,8 @@
       "30m",
       "278m"
     ],
-    "downloads_text": "419.9K",
-    "downloads": 419900,
+    "downloads_text": "464.5K",
+    "downloads": 464500,
     "tag_count": 6,
     "update_date_raw": "Dec 18, 2024 4:11 AM UTC",
     "update_date": "2024-12-18T04:11:00Z"
@@ -2058,8 +2184,8 @@
       "7.8b",
       "32b"
     ],
-    "downloads_text": "603.1K",
-    "downloads": 603100,
+    "downloads_text": "646.8K",
+    "downloads": 646800,
     "tag_count": 13,
     "update_date_raw": "Dec 10, 2024 8:03 AM UTC",
     "update_date": "2024-12-10T08:03:00Z"
@@ -2088,8 +2214,8 @@
     "sizes": [
       "568m"
     ],
-    "downloads_text": "493.6K",
-    "downloads": 493600,
+    "downloads_text": "527.5K",
+    "downloads": 527500,
     "tag_count": 3,
     "update_date_raw": "Dec 4, 2024 11:57 PM UTC",
     "update_date": "2024-12-04T23:57:00Z"
@@ -2103,8 +2229,8 @@
       "8b",
       "20b"
     ],
-    "downloads_text": "438.7K",
-    "downloads": 438700,
+    "downloads_text": "456.2K",
+    "downloads": 456200,
     "tag_count": 13,
     "update_date_raw": "Dec 4, 2024 8:10 AM UTC",
     "update_date": "2024-12-04T08:10:00Z"
@@ -2131,8 +2257,8 @@
     "sizes": [
       "7b"
     ],
-    "downloads_text": "226.5K",
-    "downloads": 226500,
+    "downloads_text": "241.8K",
+    "downloads": 241800,
     "tag_count": 5,
     "update_date_raw": "Dec 4, 2024 8:14 AM UTC",
     "update_date": "2024-12-04T08:14:00Z"
@@ -2145,8 +2271,8 @@
       "8b",
       "70b"
     ],
-    "downloads_text": "425K",
-    "downloads": 425000,
+    "downloads_text": "444.1K",
+    "downloads": 444100,
     "tag_count": 9,
     "update_date_raw": "Dec 21, 2024 3:58 AM UTC",
     "update_date": "2024-12-21T03:58:00Z"
@@ -2160,8 +2286,8 @@
     "sizes": [
       "72b"
     ],
-    "downloads_text": "615.2K",
-    "downloads": 615200,
+    "downloads_text": "630K",
+    "downloads": 630000,
     "tag_count": 17,
     "update_date_raw": "Nov 15, 2024 11:37 PM UTC",
     "update_date": "2024-11-15T23:37:00Z"
@@ -2174,8 +2300,8 @@
       "1.5b",
       "8b"
     ],
-    "downloads_text": "685.2K",
-    "downloads": 685200,
+    "downloads_text": "721.2K",
+    "downloads": 721200,
     "tag_count": 9,
     "update_date_raw": "Nov 18, 2024 7:31 AM UTC",
     "update_date": "2024-11-18T07:31:00Z"
@@ -2190,8 +2316,8 @@
       "11b",
       "90b"
     ],
-    "downloads_text": "5.6M",
-    "downloads": 5600000,
+    "downloads_text": "5.7M",
+    "downloads": 5700000,
     "tag_count": 9,
     "update_date_raw": "May 22, 2025 7:15 PM UTC",
     "update_date": "2025-05-22T19:15:00Z"
@@ -2207,8 +2333,8 @@
       "360m",
       "1.7b"
     ],
-    "downloads_text": "4.2M",
-    "downloads": 4200000,
+    "downloads_text": "4.3M",
+    "downloads": 4300000,
     "tag_count": 49,
     "update_date_raw": "Nov 1, 2024 4:57 AM UTC",
     "update_date": "2024-11-01T04:57:00Z"
@@ -2221,8 +2347,8 @@
       "2b",
       "8b"
     ],
-    "downloads_text": "355.1K",
-    "downloads": 355100,
+    "downloads_text": "368.2K",
+    "downloads": 368200,
     "tag_count": 10,
     "update_date_raw": "Nov 19, 2024 11:33 PM UTC",
     "update_date": "2024-11-19T23:33:00Z"
@@ -2269,8 +2395,8 @@
       "1b",
       "3b"
     ],
-    "downloads_text": "999.2K",
-    "downloads": 999200,
+    "downloads_text": "1M",
+    "downloads": 1000000,
     "tag_count": 33,
     "update_date_raw": "Nov 19, 2024 10:33 PM UTC",
     "update_date": "2024-11-19T22:33:00Z"
@@ -2284,8 +2410,8 @@
     "sizes": [
       "70b"
     ],
-    "downloads_text": "650.1K",
-    "downloads": 650100,
+    "downloads_text": "667.4K",
+    "downloads": 667400,
     "tag_count": 17,
     "update_date_raw": "Oct 16, 2024 11:10 PM UTC",
     "update_date": "2024-10-16T23:10:00Z"
@@ -2299,8 +2425,8 @@
       "9b",
       "27b"
     ],
-    "downloads_text": "992.5K",
-    "downloads": 992500,
+    "downloads_text": "1M",
+    "downloads": 1000000,
     "tag_count": 49,
     "update_date_raw": "Oct 11, 2024 5:58 AM UTC",
     "update_date": "2024-10-11T05:58:00Z"
@@ -2329,8 +2455,8 @@
       "1b",
       "3b"
     ],
-    "downloads_text": "87.1M",
-    "downloads": 87100000,
+    "downloads_text": "89.3M",
+    "downloads": 89300000,
     "tag_count": 63,
     "update_date_raw": "Sep 25, 2024 9:09 PM UTC",
     "update_date": "2024-09-25T21:09:00Z"
@@ -2349,8 +2475,8 @@
       "14b",
       "32b"
     ],
-    "downloads_text": "23.4M",
-    "downloads": 23400000,
+    "downloads_text": "25M",
+    "downloads": 25000000,
     "tag_count": 199,
     "update_date_raw": "May 28, 2025 1:19 AM UTC",
     "update_date": "2025-05-28T01:19:00Z"
@@ -2362,8 +2488,8 @@
     "sizes": [
       "22b"
     ],
-    "downloads_text": "583.4K",
-    "downloads": 583400,
+    "downloads_text": "599.9K",
+    "downloads": 599900,
     "tag_count": 18,
     "update_date_raw": "Sep 18, 2024 10:27 PM UTC",
     "update_date": "2024-09-18T22:27:00Z"
@@ -2377,8 +2503,8 @@
     "sizes": [
       "4b"
     ],
-    "downloads_text": "741.2K",
-    "downloads": 741200,
+    "downloads_text": "762.1K",
+    "downloads": 762100,
     "tag_count": 17,
     "update_date_raw": "Sep 18, 2024 8:21 PM UTC",
     "update_date": "2024-09-18T20:21:00Z"
@@ -2398,8 +2524,8 @@
       "32b",
       "72b"
     ],
-    "downloads_text": "44.9M",
-    "downloads": 44900000,
+    "downloads_text": "49.3M",
+    "downloads": 49300000,
     "tag_count": 133,
     "update_date_raw": "Sep 19, 2024 4:42 PM UTC",
     "update_date": "2024-09-19T16:42:00Z"
@@ -2411,8 +2537,8 @@
     "sizes": [
       "7b"
     ],
-    "downloads_text": "554.7K",
-    "downloads": 554700,
+    "downloads_text": "572.5K",
+    "downloads": 572500,
     "tag_count": 17,
     "update_date_raw": "Sep 18, 2024 6:29 PM UTC",
     "update_date": "2024-09-18T18:29:00Z"
@@ -2441,8 +2567,8 @@
       "0.5b",
       "1.5b"
     ],
-    "downloads_text": "972.6K",
-    "downloads": 972600,
+    "downloads_text": "1M",
+    "downloads": 1000000,
     "tag_count": 33,
     "update_date_raw": "Sep 11, 2024 7:13 PM UTC",
     "update_date": "2024-09-11T19:13:00Z"
@@ -2456,8 +2582,8 @@
     "sizes": [
       "8b"
     ],
-    "downloads_text": "5.7M",
-    "downloads": 5700000,
+    "downloads_text": "5.8M",
+    "downloads": 5800000,
     "tag_count": 17,
     "update_date_raw": "Nov 18, 2024 7:03 AM UTC",
     "update_date": "2024-11-18T07:03:00Z"
@@ -2469,8 +2595,8 @@
     "sizes": [
       "236b"
     ],
-    "downloads_text": "308K",
-    "downloads": 308000,
+    "downloads_text": "326.4K",
+    "downloads": 326400,
     "tag_count": 7,
     "update_date_raw": "Sep 11, 2024 7:31 PM UTC",
     "update_date": "2024-09-11T19:31:00Z"
@@ -2482,8 +2608,8 @@
     "sizes": [
       "70b"
     ],
-    "downloads_text": "638.9K",
-    "downloads": 638900,
+    "downloads_text": "652.9K",
+    "downloads": 652900,
     "tag_count": 17,
     "update_date_raw": "Sep 9, 2024 5:16 AM UTC",
     "update_date": "2024-09-09T05:16:00Z"
@@ -2496,8 +2622,8 @@
       "1.5b",
       "9b"
     ],
-    "downloads_text": "1.1M",
-    "downloads": 1100000,
+    "downloads_text": "1.2M",
+    "downloads": 1200000,
     "tag_count": 67,
     "update_date_raw": "Sep 11, 2024 4:47 PM UTC",
     "update_date": "2024-09-11T16:47:00Z"
@@ -2529,8 +2655,8 @@
       "70b",
       "405b"
     ],
-    "downloads_text": "1.8M",
-    "downloads": 1800000,
+    "downloads_text": "1.9M",
+    "downloads": 1900000,
     "tag_count": 65,
     "update_date_raw": "Dec 16, 2024 8:56 AM UTC",
     "update_date": "2024-12-16T08:56:00Z"
@@ -2557,8 +2683,8 @@
       "360m",
       "1.7b"
     ],
-    "downloads_text": "2.4M",
-    "downloads": 2400000,
+    "downloads_text": "2.5M",
+    "downloads": 2500000,
     "tag_count": 94,
     "update_date_raw": "Aug 20, 2024 5:04 PM UTC",
     "update_date": "2024-08-20T17:04:00Z"
@@ -2572,8 +2698,8 @@
     "sizes": [
       "335m"
     ],
-    "downloads_text": "303K",
-    "downloads": 303000,
+    "downloads_text": "321.3K",
+    "downloads": 321300,
     "tag_count": 3,
     "update_date_raw": "Aug 7, 2024 12:04 AM UTC",
     "update_date": "2024-08-07T00:04:00Z"
@@ -2587,8 +2713,8 @@
     "sizes": [
       "278m"
     ],
-    "downloads_text": "962.1K",
-    "downloads": 962100,
+    "downloads_text": "986.3K",
+    "downloads": 986300,
     "tag_count": 3,
     "update_date_raw": "Aug 7, 2024 12:05 AM UTC",
     "update_date": "2024-08-07T00:05:00Z"
@@ -2602,8 +2728,8 @@
     "sizes": [
       "567m"
     ],
-    "downloads_text": "8.3M",
-    "downloads": 8300000,
+    "downloads_text": "9.4M",
+    "downloads": 9400000,
     "tag_count": 3,
     "update_date_raw": "Aug 7, 2024 12:07 AM UTC",
     "update_date": "2024-08-07T00:07:00Z"
@@ -2634,8 +2760,8 @@
       "70b",
       "405b"
     ],
-    "downloads_text": "120.9M",
-    "downloads": 120900000,
+    "downloads_text": "121.7M",
+    "downloads": 121700000,
     "tag_count": 93,
     "update_date_raw": "Nov 30, 2024 10:34 PM UTC",
     "update_date": "2024-11-30T22:34:00Z"
@@ -2647,8 +2773,8 @@
     "sizes": [
       "3.8b"
     ],
-    "downloads_text": "584.7K",
-    "downloads": 584700,
+    "downloads_text": "609.7K",
+    "downloads": 609700,
     "tag_count": 17,
     "update_date_raw": "Jul 22, 2024 11:54 PM UTC",
     "update_date": "2024-07-22T23:54:00Z"
@@ -2677,8 +2803,8 @@
     "sizes": [
       "70b"
     ],
-    "downloads_text": "547.7K",
-    "downloads": 547700,
+    "downloads_text": "562.3K",
+    "downloads": 562300,
     "tag_count": 17,
     "update_date_raw": "Jul 18, 2024 4:39 PM UTC",
     "update_date": "2024-07-18T16:39:00Z"
@@ -2693,8 +2819,8 @@
       "8b",
       "70b"
     ],
-    "downloads_text": "1M",
-    "downloads": 1000000,
+    "downloads_text": "1.1M",
+    "downloads": 1100000,
     "tag_count": 33,
     "update_date_raw": "Jul 25, 2024 1:15 AM UTC",
     "update_date": "2024-07-25T01:15:00Z"
@@ -2706,8 +2832,8 @@
     "sizes": [
       "7b"
     ],
-    "downloads_text": "578.4K",
-    "downloads": 578400,
+    "downloads_text": "604.2K",
+    "downloads": 604200,
     "tag_count": 17,
     "update_date_raw": "Jul 16, 2024 5:04 PM UTC",
     "update_date": "2024-07-16T17:04:00Z"
@@ -2719,8 +2845,8 @@
     "sizes": [
       "9b"
     ],
-    "downloads_text": "716K",
-    "downloads": 716000,
+    "downloads_text": "733.3K",
+    "downloads": 733300,
     "tag_count": 17,
     "update_date_raw": "Jul 9, 2024 1:33 AM UTC",
     "update_date": "2024-07-09T01:33:00Z"
@@ -2748,8 +2874,8 @@
       "7b",
       "20b"
     ],
-    "downloads_text": "1.1M",
-    "downloads": 1100000,
+    "downloads_text": "1.2M",
+    "downloads": 1200000,
     "tag_count": 65,
     "update_date_raw": "Aug 16, 2024 9:19 PM UTC",
     "update_date": "2024-08-16T21:19:00Z"
@@ -2763,8 +2889,8 @@
       "9b",
       "27b"
     ],
-    "downloads_text": "36.6M",
-    "downloads": 36600000,
+    "downloads_text": "38.3M",
+    "downloads": 38300000,
     "tag_count": 94,
     "update_date_raw": "Aug 1, 2024 6:51 PM UTC",
     "update_date": "2024-08-01T18:51:00Z"
@@ -2777,8 +2903,8 @@
       "16b",
       "236b"
     ],
-    "downloads_text": "3.3M",
-    "downloads": 3300000,
+    "downloads_text": "3.5M",
+    "downloads": 3500000,
     "tag_count": 64,
     "update_date_raw": "Sep 6, 2024 3:33 AM UTC",
     "update_date": "2024-09-06T03:33:00Z"
@@ -2795,8 +2921,8 @@
       "7b",
       "72b"
     ],
-    "downloads_text": "6.3M",
-    "downloads": 6300000,
+    "downloads_text": "6.4M",
+    "downloads": 6400000,
     "tag_count": 97,
     "update_date_raw": "Sep 11, 2024 2:17 AM UTC",
     "update_date": "2024-09-11T02:17:00Z"
@@ -2809,8 +2935,8 @@
       "16b",
       "236b"
     ],
-    "downloads_text": "1.2M",
-    "downloads": 1200000,
+    "downloads_text": "1.3M",
+    "downloads": 1300000,
     "tag_count": 34,
     "update_date_raw": "Jun 22, 2024 12:56 PM UTC",
     "update_date": "2024-06-22T12:56:00Z"
@@ -2838,8 +2964,8 @@
       "20b",
       "34b"
     ],
-    "downloads_text": "1.7M",
-    "downloads": 1700000,
+    "downloads_text": "1.8M",
+    "downloads": 1800000,
     "tag_count": 162,
     "update_date_raw": "Sep 3, 2024 12:45 AM UTC",
     "update_date": "2024-09-03T00:45:00Z"
@@ -2852,8 +2978,8 @@
       "8b",
       "35b"
     ],
-    "downloads_text": "1.1M",
-    "downloads": 1100000,
+    "downloads_text": "1.2M",
+    "downloads": 1200000,
     "tag_count": 33,
     "update_date_raw": "May 23, 2024 8:29 PM UTC",
     "update_date": "2024-05-23T20:29:00Z"
@@ -2865,8 +2991,8 @@
     "sizes": [
       "11b"
     ],
-    "downloads_text": "563.4K",
-    "downloads": 563400,
+    "downloads_text": "578.8K",
+    "downloads": 578800,
     "tag_count": 17,
     "update_date_raw": "May 14, 2024 1:46 AM UTC",
     "update_date": "2024-05-14T01:46:00Z"
@@ -2894,8 +3020,8 @@
     "sizes": [
       "3.8b"
     ],
-    "downloads_text": "1M",
-    "downloads": 1000000,
+    "downloads_text": "1.3M",
+    "downloads": 1300000,
     "tag_count": 4,
     "update_date_raw": "May 7, 2024 9:20 PM UTC",
     "update_date": "2024-05-07T21:20:00Z"
@@ -2909,8 +3035,8 @@
     "sizes": [
       "8b"
     ],
-    "downloads_text": "2.3M",
-    "downloads": 2300000,
+    "downloads_text": "2.4M",
+    "downloads": 2400000,
     "tag_count": 4,
     "update_date_raw": "May 7, 2024 9:01 PM UTC",
     "update_date": "2024-05-07T21:01:00Z"
@@ -2923,8 +3049,8 @@
       "8b",
       "70b"
     ],
-    "downloads_text": "1M",
-    "downloads": 1000000,
+    "downloads_text": "1.1M",
+    "downloads": 1100000,
     "tag_count": 35,
     "update_date_raw": "May 5, 2024 1:05 AM UTC",
     "update_date": "2024-05-05T01:05:00Z"
@@ -2938,8 +3064,8 @@
     "sizes": [
       "1.8b"
     ],
-    "downloads_text": "2.1M",
-    "downloads": 2100000,
+    "downloads_text": "2.3M",
+    "downloads": 2300000,
     "tag_count": 18,
     "update_date_raw": "May 7, 2024 9:18 PM UTC",
     "update_date": "2024-05-07T21:18:00Z"
@@ -2952,8 +3078,8 @@
       "3.8b",
       "14b"
     ],
-    "downloads_text": "18.3M",
-    "downloads": 18300000,
+    "downloads_text": "18.5M",
+    "downloads": 18500000,
     "tag_count": 72,
     "update_date_raw": "Jul 30, 2024 6:53 PM UTC",
     "update_date": "2024-07-30T18:53:00Z"
@@ -2966,8 +3092,8 @@
       "8b",
       "70b"
     ],
-    "downloads_text": "2.2M",
-    "downloads": 2200000,
+    "downloads_text": "2.3M",
+    "downloads": 2300000,
     "tag_count": 53,
     "update_date_raw": "May 10, 2024 10:04 PM UTC",
     "update_date": "2024-05-10T22:04:00Z"
@@ -2980,8 +3106,8 @@
       "8b",
       "70b"
     ],
-    "downloads_text": "25.9M",
-    "downloads": 25900000,
+    "downloads_text": "26.1M",
+    "downloads": 26100000,
     "tag_count": 68,
     "update_date_raw": "May 21, 2024 4:54 AM UTC",
     "update_date": "2024-05-21T04:54:00Z"
@@ -3012,8 +3138,8 @@
       "137m",
       "335m"
     ],
-    "downloads_text": "3.2M",
-    "downloads": 3200000,
+    "downloads_text": "3.3M",
+    "downloads": 3300000,
     "tag_count": 16,
     "update_date_raw": "Apr 16, 2024 4:06 PM UTC",
     "update_date": "2024-04-16T16:06:00Z"
@@ -3025,8 +3151,8 @@
     "sizes": [
       "132b"
     ],
-    "downloads_text": "382.5K",
-    "downloads": 382500,
+    "downloads_text": "400.3K",
+    "downloads": 400300,
     "tag_count": 7,
     "update_date_raw": "Apr 16, 2024 4:18 AM UTC",
     "update_date": "2024-04-16T04:18:00Z"
@@ -3040,8 +3166,8 @@
     "sizes": [
       "104b"
     ],
-    "downloads_text": "838.2K",
-    "downloads": 838200,
+    "downloads_text": "864.7K",
+    "downloads": 864700,
     "tag_count": 21,
     "update_date_raw": "Aug 31, 2024 7:16 AM UTC",
     "update_date": "2024-08-31T07:16:00Z"
@@ -3054,8 +3180,8 @@
       "7b",
       "8x22b"
     ],
-    "downloads_text": "1.2M",
-    "downloads": 1200000,
+    "downloads_text": "1.3M",
+    "downloads": 1300000,
     "tag_count": 22,
     "update_date_raw": "Apr 16, 2024 12:46 AM UTC",
     "update_date": "2024-04-16T00:46:00Z"
@@ -3068,8 +3194,8 @@
       "2b",
       "7b"
     ],
-    "downloads_text": "3.3M",
-    "downloads": 3300000,
+    "downloads_text": "3.4M",
+    "downloads": 3400000,
     "tag_count": 85,
     "update_date_raw": "Jul 18, 2024 5:38 PM UTC",
     "update_date": "2024-07-18T17:38:00Z"
@@ -3098,8 +3224,8 @@
     "sizes": [
       "335m"
     ],
-    "downloads_text": "16.6M",
-    "downloads": 16600000,
+    "downloads_text": "17.8M",
+    "downloads": 17800000,
     "tag_count": 4,
     "update_date_raw": "May 6, 2024 11:36 PM UTC",
     "update_date": "2024-05-06T23:36:00Z"
@@ -3143,8 +3269,8 @@
       "22m",
       "33m"
     ],
-    "downloads_text": "3.9M",
-    "downloads": 3900000,
+    "downloads_text": "4.1M",
+    "downloads": 4099999,
     "tag_count": 10,
     "update_date_raw": "May 6, 2024 11:38 PM UTC",
     "update_date": "2024-05-06T23:38:00Z"
@@ -3156,8 +3282,8 @@
       "embedding"
     ],
     "sizes": [],
-    "downloads_text": "96.2M",
-    "downloads": 96200000,
+    "downloads_text": "100.4M",
+    "downloads": 100400000,
     "tag_count": 3,
     "update_date_raw": "Feb 21, 2024 5:26 PM UTC",
     "update_date": "2024-02-21T17:26:00Z"
@@ -3170,8 +3296,8 @@
       "2b",
       "7b"
     ],
-    "downloads_text": "8.4M",
-    "downloads": 8400000,
+    "downloads_text": "8.5M",
+    "downloads": 8500000,
     "tag_count": 102,
     "update_date_raw": "Apr 9, 2024 1:37 PM UTC",
     "update_date": "2024-04-09T13:37:00Z"
@@ -3197,8 +3323,8 @@
     "sizes": [
       "7b"
     ],
-    "downloads_text": "551K",
-    "downloads": 551000,
+    "downloads_text": "567K",
+    "downloads": 567000,
     "tag_count": 17,
     "update_date_raw": "Jan 29, 2024 11:52 PM UTC",
     "update_date": "2024-01-29T23:52:00Z"
@@ -3217,8 +3343,8 @@
       "72b",
       "110b"
     ],
-    "downloads_text": "8.2M",
-    "downloads": 8199999,
+    "downloads_text": "8.5M",
+    "downloads": 8500000,
     "tag_count": 379,
     "update_date_raw": "Apr 26, 2024 8:31 PM UTC",
     "update_date": "2024-04-26T20:31:00Z"
@@ -3230,8 +3356,8 @@
     "sizes": [
       "1.1b"
     ],
-    "downloads_text": "753.9K",
-    "downloads": 753900,
+    "downloads_text": "772.7K",
+    "downloads": 772700,
     "tag_count": 18,
     "update_date_raw": "Jan 30, 2024 9:39 AM UTC",
     "update_date": "2024-01-30T09:39:00Z"
@@ -3256,8 +3382,8 @@
     "sizes": [
       "8x7b"
     ],
-    "downloads_text": "614.3K",
-    "downloads": 614300,
+    "downloads_text": "629.4K",
+    "downloads": 629400,
     "tag_count": 18,
     "update_date_raw": "Dec 20, 2024 1:05 AM UTC",
     "update_date": "2024-12-20T01:05:00Z"
@@ -3269,8 +3395,8 @@
     "sizes": [
       "120b"
     ],
-    "downloads_text": "592.8K",
-    "downloads": 592800,
+    "downloads_text": "607.6K",
+    "downloads": 607600,
     "tag_count": 19,
     "update_date_raw": "Jan 11, 2024 1:25 AM UTC",
     "update_date": "2024-01-11T01:25:00Z"
@@ -3280,8 +3406,8 @@
     "description": "An expansion of Llama 2 that specializes in integrating both general language understanding and domain-specific knowledge, particularly in programming and mathematics.",
     "capabilities": [],
     "sizes": [],
-    "downloads_text": "951.8K",
-    "downloads": 951800,
+    "downloads_text": "980.6K",
+    "downloads": 980600,
     "tag_count": 33,
     "update_date_raw": "Jan 9, 2024 3:30 AM UTC",
     "update_date": "2024-01-09T03:30:00Z"
@@ -3293,8 +3419,8 @@
     "sizes": [
       "1.1b"
     ],
-    "downloads_text": "6.6M",
-    "downloads": 6600000,
+    "downloads_text": "7M",
+    "downloads": 7000000,
     "tag_count": 36,
     "update_date_raw": "Jan 1, 2024 2:44 AM UTC",
     "update_date": "2024-01-01T02:44:00Z"
@@ -3304,8 +3430,8 @@
     "description": "OpenHermes 2.5 is a 7B model fine-tuned by Teknium on Mistral with fully open datasets.",
     "capabilities": [],
     "sizes": [],
-    "downloads_text": "1.8M",
-    "downloads": 1800000,
+    "downloads_text": "2M",
+    "downloads": 2000000,
     "tag_count": 35,
     "update_date_raw": "Dec 29, 2023 9:45 PM UTC",
     "update_date": "2023-12-29T21:45:00Z"
@@ -3317,8 +3443,8 @@
     "sizes": [
       "8x7b"
     ],
-    "downloads_text": "562.3K",
-    "downloads": 562300,
+    "downloads_text": "577.7K",
+    "downloads": 577700,
     "tag_count": 18,
     "update_date_raw": "Dec 29, 2023 3:35 AM UTC",
     "update_date": "2023-12-29T03:35:00Z"
@@ -3330,8 +3456,8 @@
     "sizes": [
       "7b"
     ],
-    "downloads_text": "565.8K",
-    "downloads": 565800,
+    "downloads_text": "582.7K",
+    "downloads": 582700,
     "tag_count": 18,
     "update_date_raw": "Dec 29, 2023 10:06 PM UTC",
     "update_date": "2023-12-29T22:06:00Z"
@@ -3343,8 +3469,8 @@
     "sizes": [
       "7b"
     ],
-    "downloads_text": "1.9M",
-    "downloads": 1900000,
+    "downloads_text": "2M",
+    "downloads": 2000000,
     "tag_count": 120,
     "update_date_raw": "Mar 31, 2024 11:34 PM UTC",
     "update_date": "2024-03-31T23:34:00Z"
@@ -3357,8 +3483,8 @@
       "10.7b",
       "34b"
     ],
-    "downloads_text": "1.1M",
-    "downloads": 1100000,
+    "downloads_text": "1.2M",
+    "downloads": 1200000,
     "tag_count": 33,
     "update_date_raw": "Jan 2, 2024 2:26 PM UTC",
     "update_date": "2024-01-02T14:26:00Z"
@@ -3370,8 +3496,8 @@
     "sizes": [
       "2.7b"
     ],
-    "downloads_text": "1.6M",
-    "downloads": 1600000,
+    "downloads_text": "1.7M",
+    "downloads": 1700000,
     "tag_count": 15,
     "update_date_raw": "Dec 24, 2023 4:37 PM UTC",
     "update_date": "2023-12-24T16:37:00Z"
@@ -3426,8 +3552,8 @@
       "8x7b",
       "8x22b"
     ],
-    "downloads_text": "2.9M",
-    "downloads": 2900000,
+    "downloads_text": "3M",
+    "downloads": 3000000,
     "tag_count": 70,
     "update_date_raw": "Dec 20, 2024 8:27 AM UTC",
     "update_date": "2024-12-20T08:27:00Z"
@@ -3441,8 +3567,8 @@
     "sizes": [
       "7b"
     ],
-    "downloads_text": "918.3K",
-    "downloads": 918300,
+    "downloads_text": "944.8K",
+    "downloads": 944800,
     "tag_count": 17,
     "update_date_raw": "Dec 13, 2023 7:04 PM UTC",
     "update_date": "2023-12-13T19:04:00Z"
@@ -3458,8 +3584,8 @@
       "13b",
       "34b"
     ],
-    "downloads_text": "15.3M",
-    "downloads": 15300000,
+    "downloads_text": "15.5M",
+    "downloads": 15500000,
     "tag_count": 98,
     "update_date_raw": "Feb 1, 2024 8:41 AM UTC",
     "update_date": "2024-02-01T08:41:00Z"
@@ -3471,8 +3597,8 @@
     "sizes": [
       "3b"
     ],
-    "downloads_text": "558.3K",
-    "downloads": 558300,
+    "downloads_text": "582.5K",
+    "downloads": 582500,
     "tag_count": 17,
     "update_date_raw": "Dec 27, 2023 8:51 PM UTC",
     "update_date": "2023-12-27T20:51:00Z"
@@ -3484,8 +3610,8 @@
     "sizes": [
       "7b"
     ],
-    "downloads_text": "580.2K",
-    "downloads": 580200,
+    "downloads_text": "595.6K",
+    "downloads": 595600,
     "tag_count": 18,
     "update_date_raw": "Dec 5, 2023 11:59 PM UTC",
     "update_date": "2023-12-05T23:59:00Z"
@@ -3498,8 +3624,8 @@
       "7b",
       "67b"
     ],
-    "downloads_text": "1.3M",
-    "downloads": 1300000,
+    "downloads_text": "1.4M",
+    "downloads": 1400000,
     "tag_count": 64,
     "update_date_raw": "Dec 11, 2023 7:53 PM UTC",
     "update_date": "2023-12-11T19:53:00Z"
@@ -3512,8 +3638,8 @@
       "7b",
       "70b"
     ],
-    "downloads_text": "928.6K",
-    "downloads": 928600,
+    "downloads_text": "957.6K",
+    "downloads": 957600,
     "tag_count": 22,
     "update_date_raw": "Dec 5, 2023 6:31 PM UTC",
     "update_date": "2023-12-05T18:31:00Z"
@@ -3525,8 +3651,8 @@
     "sizes": [
       "7b"
     ],
-    "downloads_text": "1M",
-    "downloads": 1000000,
+    "downloads_text": "1.1M",
+    "downloads": 1100000,
     "tag_count": 36,
     "update_date_raw": "Apr 2, 2024 11:45 PM UTC",
     "update_date": "2024-04-02T23:45:00Z"
@@ -3539,8 +3665,8 @@
       "7b",
       "13b"
     ],
-    "downloads_text": "983.1K",
-    "downloads": 983100,
+    "downloads_text": "1M",
+    "downloads": 1000000,
     "tag_count": 33,
     "update_date_raw": "Nov 22, 2023 10:13 PM UTC",
     "update_date": "2023-11-22T22:13:00Z"
@@ -3554,8 +3680,8 @@
       "6.7b",
       "33b"
     ],
-    "downloads_text": "4.8M",
-    "downloads": 4800000,
+    "downloads_text": "5M",
+    "downloads": 5000000,
     "tag_count": 102,
     "update_date_raw": "Dec 28, 2023 1:05 AM UTC",
     "update_date": "2023-12-28T01:05:00Z"
@@ -3567,8 +3693,8 @@
     "sizes": [
       "40b"
     ],
-    "downloads_text": "332.1K",
-    "downloads": 332100,
+    "downloads_text": "368.2K",
+    "downloads": 368200,
     "tag_count": 7,
     "update_date_raw": "Nov 19, 2023 1:58 PM UTC",
     "update_date": "2023-11-19T13:58:00Z"
@@ -3578,8 +3704,8 @@
     "description": "A language model created by combining two fine-tuned Llama 2 70B models into one.",
     "capabilities": [],
     "sizes": [],
-    "downloads_text": "501.8K",
-    "downloads": 501800,
+    "downloads_text": "530.1K",
+    "downloads": 530100,
     "tag_count": 16,
     "update_date_raw": "Nov 17, 2023 9:54 PM UTC",
     "update_date": "2023-11-17T21:54:00Z"
@@ -3591,8 +3717,8 @@
     "sizes": [
       "7b"
     ],
-    "downloads_text": "1.2M",
-    "downloads": 1200000,
+    "downloads_text": "1.3M",
+    "downloads": 1300000,
     "tag_count": 50,
     "update_date_raw": "Dec 20, 2023 5:02 PM UTC",
     "update_date": "2023-12-20T17:02:00Z"
@@ -3619,8 +3745,8 @@
       "9b",
       "34b"
     ],
-    "downloads_text": "1.6M",
-    "downloads": 1600000,
+    "downloads_text": "1.7M",
+    "downloads": 1700000,
     "tag_count": 174,
     "update_date_raw": "May 13, 2024 8:22 AM UTC",
     "update_date": "2024-05-13T08:22:00Z"
@@ -3632,8 +3758,8 @@
     "sizes": [
       "7b"
     ],
-    "downloads_text": "941.4K",
-    "downloads": 941400,
+    "downloads_text": "964K",
+    "downloads": 964000,
     "tag_count": 33,
     "update_date_raw": "Nov 4, 2023 4:20 AM UTC",
     "update_date": "2023-11-04T04:20:00Z"
@@ -3673,8 +3799,8 @@
     "sizes": [
       "7b"
     ],
-    "downloads_text": "546.6K",
-    "downloads": 546600,
+    "downloads_text": "561K",
+    "downloads": 561000,
     "tag_count": 17,
     "update_date_raw": "Nov 2, 2023 10:27 PM UTC",
     "update_date": "2023-11-02T22:27:00Z"
@@ -3686,8 +3812,8 @@
     "sizes": [
       "34b"
     ],
-    "downloads_text": "525.1K",
-    "downloads": 525100,
+    "downloads_text": "538.9K",
+    "downloads": 538900,
     "tag_count": 16,
     "update_date_raw": "Oct 29, 2023 10:48 AM UTC",
     "update_date": "2023-10-29T10:48:00Z"
@@ -3699,8 +3825,8 @@
     "sizes": [
       "7b"
     ],
-    "downloads_text": "1.3M",
-    "downloads": 1300000,
+    "downloads_text": "1.6M",
+    "downloads": 1600000,
     "tag_count": 17,
     "update_date_raw": "Oct 11, 2023 10:00 PM UTC",
     "update_date": "2023-10-11T22:00:00Z"
@@ -3726,8 +3852,8 @@
     "sizes": [
       "13b"
     ],
-    "downloads_text": "934.7K",
-    "downloads": 934700,
+    "downloads_text": "957.7K",
+    "downloads": 957700,
     "tag_count": 32,
     "update_date_raw": "Jan 17, 2024 7:53 PM UTC",
     "update_date": "2024-01-17T19:53:00Z"
@@ -3755,8 +3881,8 @@
       "7b",
       "15b"
     ],
-    "downloads_text": "1.9M",
-    "downloads": 1900000,
+    "downloads_text": "2.3M",
+    "downloads": 2300000,
     "tag_count": 100,
     "update_date_raw": "Oct 24, 2023 9:19 AM UTC",
     "update_date": "2023-10-24T09:19:00Z"
@@ -3769,8 +3895,8 @@
       "7b",
       "15b"
     ],
-    "downloads_text": "2.3M",
-    "downloads": 2300000,
+    "downloads_text": "2.5M",
+    "downloads": 2500000,
     "tag_count": 48,
     "update_date_raw": "Feb 1, 2024 4:26 AM UTC",
     "update_date": "2024-02-01T04:26:00Z"
@@ -3784,8 +3910,8 @@
     "sizes": [
       "7b"
     ],
-    "downloads_text": "34.1M",
-    "downloads": 34100000,
+    "downloads_text": "34.4M",
+    "downloads": 34400000,
     "tag_count": 84,
     "update_date_raw": "Jul 13, 2025 12:56 AM UTC",
     "update_date": "2025-07-13T00:56:00Z"
@@ -3799,8 +3925,8 @@
       "40b",
       "180b"
     ],
-    "downloads_text": "1.2M",
-    "downloads": 1200000,
+    "downloads_text": "1.4M",
+    "downloads": 1400000,
     "tag_count": 38,
     "update_date_raw": "Oct 26, 2023 1:41 AM UTC",
     "update_date": "2023-10-26T01:41:00Z"
@@ -3812,8 +3938,8 @@
     "sizes": [
       "33b"
     ],
-    "downloads_text": "1.9M",
-    "downloads": 1900000,
+    "downloads_text": "2.2M",
+    "downloads": 2200000,
     "tag_count": 67,
     "update_date_raw": "Jan 5, 2024 5:09 AM UTC",
     "update_date": "2024-01-05T05:09:00Z"
@@ -3825,8 +3951,8 @@
     "sizes": [
       "34b"
     ],
-    "downloads_text": "1M",
-    "downloads": 1000000,
+    "downloads_text": "1.1M",
+    "downloads": 1100000,
     "tag_count": 49,
     "update_date_raw": "Dec 28, 2023 2:53 AM UTC",
     "update_date": "2023-12-28T02:53:00Z"
@@ -3841,8 +3967,8 @@
       "34b",
       "70b"
     ],
-    "downloads_text": "8M",
-    "downloads": 8000000,
+    "downloads_text": "8.7M",
+    "downloads": 8700000,
     "tag_count": 199,
     "update_date_raw": "Jul 18, 2024 5:31 PM UTC",
     "update_date": "2024-07-18T17:31:00Z"
@@ -3852,8 +3978,8 @@
     "description": "General use model based on Llama 2.",
     "capabilities": [],
     "sizes": [],
-    "downloads_text": "979.9K",
-    "downloads": 979900,
+    "downloads_text": "1M",
+    "downloads": 1000000,
     "tag_count": 73,
     "update_date_raw": "Oct 30, 2023 2:54 AM UTC",
     "update_date": "2023-10-30T02:54:00Z"
@@ -3865,8 +3991,8 @@
     "sizes": [
       "13b"
     ],
-    "downloads_text": "671.9K",
-    "downloads": 671900,
+    "downloads_text": "688.3K",
+    "downloads": 688300,
     "tag_count": 18,
     "update_date_raw": "Oct 28, 2023 3:29 PM UTC",
     "update_date": "2023-10-28T15:29:00Z"
@@ -3878,8 +4004,8 @@
     "sizes": [
       "13b"
     ],
-    "downloads_text": "540.2K",
-    "downloads": 540200,
+    "downloads_text": "554.3K",
+    "downloads": 554300,
     "tag_count": 17,
     "update_date_raw": "Oct 28, 2023 7:41 PM UTC",
     "update_date": "2023-10-28T19:41:00Z"
@@ -3893,8 +4019,8 @@
       "13b",
       "30b"
     ],
-    "downloads_text": "1.3M",
-    "downloads": 1300000,
+    "downloads_text": "1.4M",
+    "downloads": 1400000,
     "tag_count": 49,
     "update_date_raw": "Oct 28, 2023 5:20 PM UTC",
     "update_date": "2023-10-28T17:20:00Z"
@@ -3908,8 +4034,8 @@
       "13b",
       "70b"
     ],
-    "downloads_text": "1.1M",
-    "downloads": 1100000,
+    "downloads_text": "1.2M",
+    "downloads": 1200000,
     "tag_count": 64,
     "update_date_raw": "Dec 19, 2023 4:02 PM UTC",
     "update_date": "2023-12-19T16:02:00Z"
@@ -3923,8 +4049,8 @@
       "13b",
       "33b"
     ],
-    "downloads_text": "1.3M",
-    "downloads": 1300000,
+    "downloads_text": "1.4M",
+    "downloads": 1400000,
     "tag_count": 111,
     "update_date_raw": "Oct 28, 2023 4:30 PM UTC",
     "update_date": "2023-10-28T16:30:00Z"
@@ -3938,8 +4064,8 @@
       "13b",
       "70b"
     ],
-    "downloads_text": "998.7K",
-    "downloads": 998700,
+    "downloads_text": "1M",
+    "downloads": 1000000,
     "tag_count": 49,
     "update_date_raw": "Oct 29, 2023 9:57 PM UTC",
     "update_date": "2023-10-29T21:57:00Z"
@@ -3967,8 +4093,8 @@
     "sizes": [
       "13b"
     ],
-    "downloads_text": "532.3K",
-    "downloads": 532300,
+    "downloads_text": "546.7K",
+    "downloads": 546700,
     "tag_count": 17,
     "update_date_raw": "Oct 29, 2023 7:52 AM UTC",
     "update_date": "2023-10-29T07:52:00Z"
@@ -3994,8 +4120,8 @@
     "sizes": [
       "7b"
     ],
-    "downloads_text": "752K",
-    "downloads": 752000,
+    "downloads_text": "766.6K",
+    "downloads": 766600,
     "tag_count": 17,
     "update_date_raw": "Oct 29, 2023 6:00 AM UTC",
     "update_date": "2023-10-29T06:00:00Z"
@@ -4009,8 +4135,8 @@
       "13b",
       "70b"
     ],
-    "downloads_text": "7.6M",
-    "downloads": 7600000,
+    "downloads_text": "7.7M",
+    "downloads": 7700000,
     "tag_count": 102,
     "update_date_raw": "Dec 27, 2023 9:21 PM UTC",
     "update_date": "2023-12-27T21:21:00Z"
@@ -4050,8 +4176,8 @@
     "sizes": [
       "13b"
     ],
-    "downloads_text": "592.3K",
-    "downloads": 592300,
+    "downloads_text": "609.1K",
+    "downloads": 609100,
     "tag_count": 18,
     "update_date_raw": "Dec 27, 2023 8:51 PM UTC",
     "update_date": "2023-12-27T20:51:00Z"
@@ -4063,8 +4189,8 @@
     "sizes": [
       "13b"
     ],
-    "downloads_text": "620.4K",
-    "downloads": 620400,
+    "downloads_text": "636.1K",
+    "downloads": 636100,
     "tag_count": 19,
     "update_date_raw": "Oct 29, 2023 6:38 AM UTC",
     "update_date": "2023-10-29T06:38:00Z"
