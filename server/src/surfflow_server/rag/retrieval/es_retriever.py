@@ -1,21 +1,9 @@
 # coding=utf-8
-from dataclasses import dataclass
-
 from elasticsearch import Elasticsearch
 
 from surfflow_server.config import ES_INDEX_SURFFLOW_DOC, ES_SERVER
-
-
-@dataclass
-class SearchHit:
-    chunk_id: str
-    article_id: str
-    document_id: str
-    article_title: str
-    text: str
-    score: float
-    collection: str | None = None
-    published_at: str | None = None
+from surfflow_server.rag.retrieval import parse_search_hits
+from surfflow_server.schemas.rag import SearchHit
 
 
 def search_bm25(
@@ -60,26 +48,11 @@ def search_bm25(
         },
     }
 
-    response = es.search(index=index_name, body=body)
+    response = es.search(index=index_name,
+                         body=body,
+                         source_excludes=['embedding', 'embedding_06b', 'embedding_gamma_740m'])
 
-    results = []
-
-    for hit in response['hits']['hits']:
-        source = hit['_source']
-
-        results.append(
-            SearchHit(
-                chunk_id=source['chunk_id'],
-                article_id=source['article_id'],
-                document_id=source['document_id'],
-                article_title=source['title'],
-                text=source['text'],
-                score=hit['_score'],
-                collection=source.get('collection'),
-                published_at=source.get('published_at'),
-            )
-        )
-
+    results = parse_search_hits(response)
     return results
 
 
