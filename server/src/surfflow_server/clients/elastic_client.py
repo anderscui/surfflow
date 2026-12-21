@@ -108,7 +108,7 @@ class ElasticsearchClient:
         return self.client.indices.exists(index=index).body
 
     def create_index(self, index: str, mappings: dict[str, Any]) -> ObjectApiResponse:
-        resp = self.client.indices.create(index=index, mappings=mappings)
+        resp = self.client.indices.create(index=index, mappings=mappings, timeout='10s')
         logger.debug(f'create es index: {resp}')
         return resp
 
@@ -266,30 +266,30 @@ if __name__ == '__main__':
     #
     # mappings = json_load(ES_FILE_MAPPINGS_FILE)
     # client.create_index(ES_INDEX_LOCAL_FILE, mappings)
-    #
-    # # index docs
-    # LOCAL_FILE = f'~/data/dev/surfflow/local_files_261030_2.json'
-    # METADATA_FILE = f'~/data/dev/surfflow/local_metadata_261030_2.json'
-    # EMBED_FILE = f'~/data/dev/surfflow/local_embeddings_261030_2.json'
-    # local_file_records = json_load(LOCAL_FILE)
-    # local_file_metadata = json_load(METADATA_FILE)
-    # local_file_embeddings = json_load(EMBED_FILE)
-    # print(len(local_file_records), 'records loaded')
-    # print(len(local_file_metadata), 'metadata loaded')
-    # print(len(local_file_embeddings), 'embeddings loaded')
-    #
-    # docs = convert_local_files(local_file_records, local_file_metadata, local_file_embeddings)
-    # print(f'{len([1 for doc in docs if doc['embedding'] is not None])} files have embeddings.')
-    # client.bulk_index_documents(ES_INDEX_LOCAL_FILE, docs, n_bulk=1000)
-    # print(f'index docs: done')
+
+    # index docs
+    LOCAL_FILE = f'~/data/dev/surfflow/local_files_261217_2.json'
+    METADATA_FILE = f'~/data/dev/surfflow/local_metadata_261217_2.json'
+    EMBED_FILE = f'~/data/dev/surfflow/local_embeddings_261217_2.json'
+    local_file_records = json_load(LOCAL_FILE)
+    local_file_metadata = json_load(METADATA_FILE)
+    local_file_embeddings = json_load(EMBED_FILE)
+    print(len(local_file_records), 'records loaded')
+    print(len(local_file_metadata), 'metadata loaded')
+    print(len(local_file_embeddings), 'embeddings loaded')
+
+    docs = convert_local_files(local_file_records, local_file_metadata, local_file_embeddings)
+    print(f'{len([1 for doc in docs if doc['embedding'] is not None])} files have embeddings.')
+    client.bulk_index_documents(ES_INDEX_LOCAL_FILE, docs, n_bulk=1000)
+    print(f'index docs: done')
 
     # file_types=['link', 'book', 'video']
     # print(client.search_docs(ES_INDEX, query='藝術', excludes=['edition', 'year']))
 
-    # search docs
-    # searched_files = client.search_local_docs(ES_INDEX, query='西方哲学史 讲演', size=5)
-    searched_files = client.search_local_docs(ES_INDEX_LOCAL_FILE, query='历史 地理', size=50)
-    print(searched_files.total, searched_files.num_hits)
-    for file_info in searched_files.hits:
-        print(file_info)
-        print()
+    # # search docs
+    # # searched_files = client.search_local_docs(ES_INDEX, query='西方哲学史 讲演', size=5)
+    # searched_files = client.search_local_docs(ES_INDEX_LOCAL_FILE, query='历史 地理', size=50)
+    # print(searched_files.total, searched_files.num_hits)
+    # for file_info in searched_files.hits:
+    #     print(file_info)
+    #     print()

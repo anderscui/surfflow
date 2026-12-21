@@ -1,8 +1,12 @@
 # coding=utf-8
+import os
 from pathlib import Path
 from typing import Callable
 
 import requests
+from dotenv import load_dotenv
+
+load_dotenv()
 
 
 def download_file(session, url, dest):
@@ -53,8 +57,12 @@ def download_github_releases(
     session = requests.Session()
     session.headers.update({
         'Accept': 'application/vnd.github+json',
+        'X-GitHub-Api-Version': '2022-11-28',
         'User-Agent': 'surfflow-release-downloader',
     })
+    token = os.getenv('GITHUB_TOKEN')
+    if token:
+        session.headers['Authorization'] = f'Bearer {token}'
 
     scanned = 0
     matched = 0
@@ -151,5 +159,5 @@ if __name__ == '__main__':
                              release_predate=lambda release: 'TIME Magazine' in release,
                              per_page=50,
                              max_pages=10,
-                             stop_tag='tm-20261109',
+                             stop_tag='tm-20261207',
                              dry_run=False)

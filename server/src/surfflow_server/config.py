@@ -20,9 +20,10 @@ logger.debug(f'working dir: {WORKING_DIR}')
 logger.debug(f'archive dir: {ARCHIVE_DIR}')
 
 SOURCE_DIRS = [
-    '~/Downloads/to_read',
-    '~/Downloads/books/',
-    '~/Downloads/movie',
+    '~/Downloads',
+    # '~/Downloads/to_read',
+    # '~/Downloads/books/',
+    # '~/Downloads/movie',
     '~/data/corpus',
     '/Volumes/T2/books',
     '/Volumes/T2/movie',

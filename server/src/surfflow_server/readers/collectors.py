@@ -237,20 +237,15 @@ def collect_files(output_file, prev_files=None):
     logger.debug(f'finish all dirs, file count: {len(collected)}, time: {time.time() - start}')
 
 
-def collect_updated_files(output_file, prev_files=None):
-    if prev_files is None:
-        prev_files = {}
-
-
 if __name__ == '__main__':
     from surfflow_server.config import SURFFLOW_EMB_DB
     from surfflow_server.embedders.embedding_caches import SqliteEmbeddingCache
 
-    OUTPUT_KEY = '261030_2'
-    PREV_LOCAL_FILE = '~/data/dev/surfflow/local_files_261030_1.json'
+    OUTPUT_KEY = '261217_2'
+    PREV_LOCAL_FILE = '~/data/dev/surfflow/local_files_261217_1.json'
     LOCAL_FILE = f'~/data/dev/surfflow/local_files_{OUTPUT_KEY}.json'
 
-    PREV_METADATA_FILE = '~/data/dev/surfflow/local_metadata_261030_1.json'
+    PREV_METADATA_FILE = '~/data/dev/surfflow/local_metadata_261217_1.json'
     METADATA_FILE = f'~/data/dev/surfflow/local_metadata_{OUTPUT_KEY}.json'
 
     OUTPUT_EMBED_FILE = f'~/data/dev/surfflow/local_embeddings_{OUTPUT_KEY}.json'
