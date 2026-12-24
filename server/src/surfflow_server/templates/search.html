@@ -28,6 +28,7 @@
       flex-wrap: wrap;
       gap: .4rem;
       margin-top: .55rem;
+      align-items: center;
     }
 
     .file-actions button {
@@ -35,10 +36,51 @@
       margin: 0;
       padding: .25rem .6rem;
       font-size: .75rem;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
     }
 
-    .file-actions .archive {
+    .file-actions button img {
+      display: block;
+    }
+
+    /*.file-actions .archive {*/
+    /*  margin-left: auto;*/
+    /*}*/
+
+    /*.file-actions .vote-start {*/
+    /*  margin-left: auto;*/
+    /*}*/
+
+    .file-actions .vote-button {
+      min-width: 2rem;
+      padding-inline: .4rem;
+      font-size: .85rem;
+    }
+
+    .file-votes {
       margin-left: auto;
+      min-width: 1.5rem;
+      text-align: center;
+      font-size: .85rem;
+      font-weight: 600;
+      font-variant-numeric: tabular-nums;
+      color: var(--pico-muted-color);
+    }
+
+    .file-votes[data-value="1"] {
+      color: #2e9b55;
+    }
+
+    .file-votes[data-value="-1"] {
+      color: #d64545;
+    }
+
+    @media (max-width: 480px) {
+      .file-actions .vote-start {
+        margin-left: 0;
+      }
     }
   </style>
 </head>
@@ -79,6 +121,7 @@
           type: item.extension ?? item.ext ?? item.file_type ?? '',
           score: item.score ?? null,
           source: item.source ?? '',
+          votes: item.votes ?? 0,
         };
       });
     }
@@ -92,16 +135,60 @@
         ['Reveal', 'reveal'],
         ['Copy Path', 'copy_path'],
         // ['Archive', 'archive'],
+        ['👍', 'upvote'],
+        ['👎', 'downvote'],
+        ['Reset', 'reset_vote'],
       ];
+
+      const icons = {
+        upvote: '/static/icons/thumbs-up.svg',
+        downvote: '/static/icons/thumbs-down.svg',
+        reset_vote: '/static/icons/rotate-ccw.svg',
+      };
+
+      const votes = document.createElement('span');
+      votes.className = 'file-votes';
+
+      function updateVotes(value) {
+        file.votes = value;
+        votes.textContent = value === 0
+          ? ''
+          : value > 0 ? `+${value}` : String(value);
+
+        votes.dataset.value = Math.sign(value);
+      }
+
+      updateVotes(file.votes);
 
       for (const [label, action] of buttons) {
         const button = document.createElement('button');
         button.type = 'button';
-        button.textContent = label;
+        // button.textContent = label;
         button.className = 'secondary outline';
+        button.title = action.replaceAll('_', ' ');
+        button.setAttribute('aria-label', button.title);
 
-        if (action === 'archive') {
-          button.classList.add('archive');
+        if (icons[action]) {
+          const img = document.createElement('img');
+          img.src = icons[action];
+          img.alt = '';
+          img.width = 16;
+          img.height = 16;
+          button.appendChild(img);
+        } else {
+          button.textContent = label;
+        }
+
+        // if (action === 'archive') {
+        //   button.classList.add('archive');
+        // }
+
+        if (action === 'upvote') {
+          button.classList.add('vote-start');
+        }
+
+        if (action === 'upvote' || action === 'downvote') {
+          button.classList.add('vote-button');
         }
 
         button.addEventListener('click', async () => {
@@ -122,6 +209,10 @@
 
           await handleFileAction(action, file);
         });
+
+        if (action === 'upvote') {
+          actions.appendChild(votes);
+        }
         actions.appendChild(button);
       }
 
