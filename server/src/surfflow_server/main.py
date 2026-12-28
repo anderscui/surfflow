@@ -15,6 +15,7 @@ from surfflow_server.handlers.book_handler import extract_book_titles
 from surfflow_server.handlers.douban_book_handler import get_chart_sync_status, save_book_chart, save_book_latest_batch
 from surfflow_server.handlers.ff_download_handler import save_ff_downloads, list_ff_downloads
 from surfflow_server.handlers.ff_history_handler import get_last_hist_sync_time, save_ff_history_sync
+from surfflow_server.handlers.file_vote_handler import upvote_file, downvote_file, reset_file_votes, get_file_votes_batch
 from surfflow_server.handlers.operation_log_handler import save_operation_log
 from surfflow_server.schemas import ExtractBookRequest, FirefoxHistorySyncRequest, ChartBatch, LatestBatch
 from surfflow_server.schemas import FirefoxDownloadSyncResult, FirefoxDownloadBatch, FirefoxDownload
@@ -177,7 +178,11 @@ def search_file(q: str,
                 n: Annotated[int, Query(ge=1, le=100)] = 10):
     searcher = get_default_local_file_searcher()
     files = searcher.search(q, limit=n)
-    logger.debug(files[:5])
+    file_paths = [f.raw_path for f in files]
+    votes = get_file_votes_batch(file_paths)
+    for file in files:
+        file.votes = votes.get(file.raw_path)
+    logger.debug(files[:3])
     return files
 
 
@@ -206,6 +211,15 @@ def local_file_actions(req: FileActionRequest):
             return {"ok": True, 'path': str(path)}
         case FileAction.ARCHIVE:
             return {"ok": True, 'path': str(path)}
+        case action if action in {FileAction.UPVOTE, FileAction.DOWNVOTE, FileAction.RESETVOTE}:
+            vote_act_map = {
+                FileAction.UPVOTE: upvote_file,
+                FileAction.DOWNVOTE: downvote_file,
+                FileAction.RESETVOTE: reset_file_votes
+            }
+            func = vote_act_map[action]
+            result = func(str(path))
+            return {'ok': True, 'path': str(path), 'votes': result}
 
     # unknown action
     return {"ok": False}

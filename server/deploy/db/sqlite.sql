@@ -130,3 +130,10 @@ CREATE TABLE IF NOT EXISTS file_tags (
 );
 CREATE INDEX idx_file_tags_tagger_version
 ON file_tags(tagger, tags_version);
+
+CREATE TABLE IF NOT EXISTS file_votes (
+    raw_path TEXT PRIMARY KEY,
+    votes INTEGER NOT NULL DEFAULT 0,
+    created_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP,
+    updated_at TEXT NOT NULL DEFAULT CURRENT_TIMESTAMP
+);

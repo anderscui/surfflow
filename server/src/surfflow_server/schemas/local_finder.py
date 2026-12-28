@@ -9,6 +9,9 @@ class FileAction(StrEnum):
     REVEAL = 'reveal'
     COPY_PATH = 'copy_path'
     ARCHIVE = 'archive'
+    UPVOTE = 'upvote'
+    DOWNVOTE = 'downvote'
+    RESETVOTE = 'reset_vote'
 
 
 class FileActionRequest(BaseModel):

@@ -18,6 +18,8 @@ class SearchResult(BaseModel):
     matched_text: str | None = None
     metadata: dict | None = None
 
+    votes: int | None = None
+
 
 class SearchedFileInfo(BaseModel):
     id: str
