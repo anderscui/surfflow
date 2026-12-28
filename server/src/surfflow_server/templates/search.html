@@ -158,7 +158,7 @@
         votes.dataset.value = Math.sign(value);
       }
 
-      updateVotes(file.votes);
+      updateVotes(file.votes ?? 0);
 
       for (const [label, action] of buttons) {
         const button = document.createElement('button');
@@ -207,7 +207,10 @@
             return;
           }
 
-          await handleFileAction(action, file);
+          const result = await handleFileAction(action, file);
+          if (typeof result?.votes === 'number') {
+            updateVotes(result.votes);
+          }
         });
 
         if (action === 'upvote') {
@@ -278,6 +281,9 @@
 
         if (action === 'archive') {
           status.textContent = `已归档：${file.name}`;
+        }
+        if (['upvote', 'downvote', 'reset_vote'].includes(action)) {
+          return await response.json();
         }
       } catch (error) {
         console.error(`${action} failed:`, error);
