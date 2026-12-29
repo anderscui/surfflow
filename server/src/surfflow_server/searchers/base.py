@@ -192,6 +192,19 @@ def get_default_local_file_searcher():
     return file_searcher
 
 
+def rerank_by_votes(results: list[SearchResult]):
+    def re_key(sr: SearchResult):
+        votes = sr.votes if sr.votes is not None else 0
+        # return (votes > 0) - (votes < 0)
+        return votes
+
+    return sorted(
+        results,
+        key=re_key,
+        reverse=True
+    )
+
+
 if __name__ == '__main__':
     hybrid_searcher = get_default_local_file_searcher()
     for p in hybrid_searcher.search('叶嘉莹 唐诗宋词', limit=10):

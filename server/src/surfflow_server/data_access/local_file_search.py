@@ -1,8 +1,8 @@
 # coding=utf-8
 import sqlite3
 
-MIN_VOTES = -3
-MAX_VOTES = 3
+# MIN_VOTES = -3
+# MAX_VOTES = 3
 
 
 def get_votes(conn: sqlite3.Connection, raw_path: str) -> int:
@@ -45,14 +45,12 @@ def update_votes(conn: sqlite3.Connection, raw_path: str, delta: int) -> int:
         INSERT INTO file_votes (raw_path, votes)
         VALUES (?, ?)
         ON CONFLICT(raw_path) DO UPDATE SET
-            votes = MAX(?, MIN(?, file_votes.votes + excluded.votes)),
+            votes = file_votes.votes + excluded.votes,
             updated_at = CURRENT_TIMESTAMP
         RETURNING votes
     ''', (
         raw_path,
-        delta,
-        MIN_VOTES,
-        MAX_VOTES
+        delta
     )).fetchone()
 
     votes = row[0]

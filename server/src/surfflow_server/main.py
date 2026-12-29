@@ -1,6 +1,8 @@
 # coding=utf-8
+import asyncio
 import re
 import subprocess
+from contextlib import asynccontextmanager
 from typing import Annotated
 
 import uvicorn
@@ -21,13 +23,43 @@ from surfflow_server.schemas import ExtractBookRequest, FirefoxHistorySyncReques
 from surfflow_server.schemas import FirefoxDownloadSyncResult, FirefoxDownloadBatch, FirefoxDownload
 from surfflow_server.schemas import OperationLogResponse, OperationLogRequest
 from surfflow_server.schemas.local_finder import FileActionRequest, FileAction
-from surfflow_server.searchers import get_default_local_file_searcher
+from surfflow_server.searchers import get_default_local_file_searcher, rerank_by_votes
+from surfflow_server.clients.file_watchers import watch_files, report_changes
 
 router_db_book_chart = APIRouter(prefix='/api/v1/douban/book_chart', tags=['douban-book-chart'])
 router_db_book_latest = APIRouter(prefix='/api/v1/douban/book_latest', tags=['douban-book-latest'])
 
+
+@asynccontextmanager
+async def lifespan(app: FastAPI):
+    # Existing startup logic
+
+    watcher_task = asyncio.create_task(
+        watch_files(),
+        name='file-watcher',
+    )
+
+    reporter_task = asyncio.create_task(
+        report_changes(),
+        name='file-watch-reporter',
+    )
+
+    try:
+        yield
+    finally:
+        watcher_task.cancel()
+        reporter_task.cancel()
+
+        await asyncio.gather(
+            watcher_task,
+            reporter_task,
+            return_exceptions=True,
+        )
+        # Existing shutdown logic
+
+
 def create_app() -> FastAPI:
-    app = FastAPI(title="SurfFlow Server", version="0.1.0")
+    app = FastAPI(title="SurfFlow Server", version="0.1.0", lifespan=lifespan)
 
     app.add_middleware(
         CORSMiddleware,
@@ -182,6 +214,7 @@ def search_file(q: str,
     votes = get_file_votes_batch(file_paths)
     for file in files:
         file.votes = votes.get(file.raw_path)
+    files = rerank_by_votes(files)
     logger.debug(files[:3])
     return files
 
